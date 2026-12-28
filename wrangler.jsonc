@@ -2,8 +2,8 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "is-nikke",
   "compatibility_date": "2026-12-17",
-  // Keep both off until the account subdomain is neutral
-  "workers_dev": false,
+  // Public at is-nikke.openfiles.workers.dev, preview URLs stay off
+  "workers_dev": true,
   "preview_urls": false,
   // Static files only, no Worker code
   "assets": {
