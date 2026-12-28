@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "They kiss to practice for a fake marriage.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Maiden story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Maiden/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

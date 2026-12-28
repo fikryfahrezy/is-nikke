@@ -1,0 +1,38 @@
+{
+  "moments": [
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She hugs him and jokes about filing their marriage papers.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Arcana story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Arcana/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "flirting",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 2",
+      "summary": "She flirts by asking for his number.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Arcana story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Arcana/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

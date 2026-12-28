@@ -1,0 +1,38 @@
+{
+  "moments": [
+    {
+      "act": "romance",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "D: Killer Wife, Episode 5",
+      "summary": "Their fake marriage ends, but she comes back and they pick up where they left off.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: D: Killer Wife story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/D:_Killer_Wife/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "romance",
+      "type": "stated",
+      "where": "bond_story",
+      "location": "D: Killer Wife, Episode 5",
+      "summary": "She admits she enjoyed being his wife.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: D: Killer Wife story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/D:_Killer_Wife/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

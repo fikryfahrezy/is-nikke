@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 2",
+      "summary": "They kiss after a movie, while she is keeping him captive.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Isabel story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Isabel/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

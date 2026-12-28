@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "flirting",
+      "type": "stated",
+      "where": "bond_story",
+      "location": "Episode 3",
+      "summary": "She calls him a flirt and says his looks have charmed her.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Nayuta story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Nayuta/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

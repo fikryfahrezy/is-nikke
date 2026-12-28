@@ -2,6 +2,23 @@
   "moments": [
     {
       "act": "romance",
+      "type": "stated",
+      "where": "bond_story",
+      "location": "Anis: Star, Episode 4",
+      "summary": "She admits she has loved him for a long time.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Anis: Star story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Anis:_Star/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "romance",
       "type": "implied",
       "where": "bond_story",
       "location": "Anis: Sparkling Summer, Episode 5",

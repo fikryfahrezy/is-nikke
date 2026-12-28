@@ -1,0 +1,38 @@
+{
+  "moments": [
+    {
+      "act": "romance",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Mast: Romantic Maid, Episode 4",
+      "summary": "She asks him out on a date.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Mast: Romantic Maid story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Mast:_Romantic_Maid/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Mast: Romantic Maid, Episode 5",
+      "summary": "She plays his personal maid for a day, and he hugs her.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Mast: Romantic Maid story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Mast:_Romantic_Maid/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

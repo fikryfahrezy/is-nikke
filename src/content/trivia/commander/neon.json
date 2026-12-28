@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "flirting",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 4",
+      "summary": "He makes a \"gun\" joke, and she blushes when she gets it.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Neon story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Neon/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

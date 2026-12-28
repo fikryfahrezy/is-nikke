@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She asks for encouragement and he kisses her.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Soda story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Soda/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

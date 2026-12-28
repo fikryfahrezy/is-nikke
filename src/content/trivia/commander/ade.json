@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "They hug after a week of swapping maid and master roles.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Ade story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Ade/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

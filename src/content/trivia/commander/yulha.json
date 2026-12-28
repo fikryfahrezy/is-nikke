@@ -1,0 +1,38 @@
+{
+  "moments": [
+    {
+      "act": "slept_together",
+      "type": "implied",
+      "where": "bond_story",
+      "location": "Episode 4",
+      "summary": "She kisses him and tells him to make a move. He pulls her into the room and the door closes.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Yulha story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Yulha/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 4",
+      "summary": "She kisses him outside the bedroom.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Yulha story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Yulha/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

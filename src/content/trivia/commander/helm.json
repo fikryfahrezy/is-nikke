@@ -18,6 +18,23 @@
       ]
     },
     {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Helm: Aquamarine, Episode 5",
+      "summary": "They kiss twice, and he promises to teach her about love.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Helm: Aquamarine story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Helm:_Aquamarine/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
       "act": "romance",
       "type": "shown",
       "where": "favorite_item",

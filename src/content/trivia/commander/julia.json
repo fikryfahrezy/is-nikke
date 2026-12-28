@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She kisses him before leaving for the surface.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Julia story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Julia/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

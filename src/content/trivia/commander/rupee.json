@@ -1,0 +1,38 @@
+{
+  "moments": [
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Rupee: Winter Shopper, Episode 5",
+      "summary": "He kisses her on a date at the end of the year.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Rupee: Winter Shopper story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rupee:_Winter_Shopper/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "romance",
+      "type": "stated",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She confesses, and her friends notice they are dating.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Rupee story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rupee/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "moments": [
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She kisses him twice and thanks him for his help.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Diesel story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Diesel/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 4",
+      "summary": "He hugs her when she cries about her brother.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Diesel story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Diesel/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}
