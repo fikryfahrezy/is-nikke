@@ -27,9 +27,9 @@ If the site address changes, update `astro.config.mjs` and `public/robots.txt`.
 
 ## Request form
 
-`worker/index.ts` receives the form at `/api/request` and opens a GitHub issue. It needs two Worker **secrets**, set in the Cloudflare dashboard, never in this repo:
+`worker/index.ts` receives the form at `/api/request` and opens a GitHub issue. It needs:
 
-- `GITHUB_TOKEN`: fine-grained token for this repo only, with Issues set to "Read and write"
-- `GITHUB_REPO`: `owner/name`
+- `GITHUB_TOKEN`: a runtime **secret** set in the Cloudflare dashboard, never in this repo. Use a fine-grained token for this repo only, with Issues set to "Read and write".
+- `GITHUB_REPO`: `owner/name`, set in `wrangler.jsonc`.
 
 Run `bun run test` to test it. Treat issue text as untrusted input from strangers.
