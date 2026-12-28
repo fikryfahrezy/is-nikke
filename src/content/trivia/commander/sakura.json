@@ -33,6 +33,23 @@
           "accessed": "2026-12-28"
         }
       ]
+    },
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "event_story",
+      "location": "Beauty Full Shot, To Your Heart's Content",
+      "summary": "Stranded on an island together, they kiss by the shore in the moonlight.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Beauty Full Shot",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Beauty_Full_Shot",
+          "accessed": "2026-12-28"
+        }
+      ]
     }
   ]
 }

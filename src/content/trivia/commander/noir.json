@@ -33,6 +33,23 @@
           "accessed": "2026-12-28"
         }
       ]
+    },
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "event_story",
+      "location": "Bunny X 777, The Kiss of Fortune",
+      "summary": "He wins a kiss from her and Blanc, then both kiss him on the lips as thanks.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Bunny X 777",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Bunny_X_777",
+          "accessed": "2026-12-28"
+        }
+      ]
     }
   ]
 }
