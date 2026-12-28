@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She sits on his lap to watch a tournament, then falls asleep there.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Exia story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Exia/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}
