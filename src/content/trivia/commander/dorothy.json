@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "event_story",
+      "location": "Boom! The Ghost!, Longing",
+      "summary": "He wraps his arms around her to stop her from killing Rapi.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Boom! The Ghost!",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Boom!_The_Ghost!",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

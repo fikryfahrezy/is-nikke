@@ -4,15 +4,15 @@
       "act": "close_contact",
       "type": "shown",
       "where": "event_story",
-      "location": "New Year, New Sword",
+      "location": "New Year, New Sword, Prologue",
       "summary": "She kisses his cheek in front of everyone.",
       "spoiler": true,
       "verified": false,
       "sources": [
         {
           "kind": "wiki",
-          "ref": "NIKKE Wiki: Ade story",
-          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Ade/Story",
+          "ref": "NIKKE Wiki: New Year, New Sword",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/New_Year,_New_Sword",
           "accessed": "2026-12-28"
         }
       ]
