@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "slept_together",
+      "type": "implied",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She asks to taste more than his fingers, and he agrees. Both end the night \"very satisfied\".",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Bready story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Bready/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}
