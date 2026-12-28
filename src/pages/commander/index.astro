@@ -2,15 +2,19 @@
 import Base from '../../layouts/Base.astro';
 import CaseFile from '../../components/CaseFile.astro';
 import Portrait from '../../components/Portrait.astro';
-import { counts, getRoster } from '../../lib/commander';
+import { awaiting, counts, getRoster } from '../../lib/commander';
 import { ACTS, EVIDENCE, PLACES, TIERS } from '../../lib/labels';
 
 const roster = await getRoster();
-const ranked = roster.filter((n) => n.tier);
-const others = roster.filter((n) => !n.tier);
-// Filters look only at the moments that put a Nikke in her tier.
+const ranked = roster.filter((n) => n.tier || n.pending);
+const others = roster.filter((n) => !n.tier && !n.pending);
+const rows = [
+  ...TIERS.map((t) => ({ ...t, letter: t.id as string, members: ranked.filter((n) => n.tier === t.id) })),
+  { id: 'pending', letter: '?', name: 'Under review', note: 'Leads not checked in the game yet', members: ranked.filter((n) => n.pending) },
+];
+// Filters look only at the moments that put a Nikke in her row.
 const deciding = (n: (typeof ranked)[number]) =>
-  n.moments.filter((m) => counts(m) && ACTS[m.act].tier === n.tier);
+  n.moments.filter((m) => (n.pending ? awaiting(m) : counts(m) && ACTS[m.act].tier === n.tier));
 const evidence = Object.entries(EVIDENCE).filter(([k]) => k !== 'fan_theory');
 ---
 <Base title="Commander relations" description="A sourced tier list of the Commander's canon relationships in NIKKE.">
@@ -29,12 +33,11 @@ const evidence = Object.entries(EVIDENCE).filter(([k]) => k !== 'fan_theory');
   </form>
   <p id="status" class="muted" role="status"></p>
 
-  {TIERS.map((t) => {
-    const members = ranked.filter((n) => n.tier === t.id);
+  {rows.map(({ members, ...t }) => {
     return (
       <section class="tier" data-tier={t.id} aria-labelledby={`tier-${t.id}`}>
         <div class="tier-label">
-          <span class="letter" aria-hidden="true">{t.id}</span>
+          <span class="letter" aria-hidden="true">{t.letter}</span>
           <div><h2 id={`tier-${t.id}`}>{t.name}</h2><p>{t.note}</p></div>
         </div>
         <ul class="cards">

@@ -1,0 +1,50 @@
+{
+  "moments": [
+    {
+      "act": "romance",
+      "type": "implied",
+      "where": "bond_story",
+      "location": "Anis: Sparkling Summer, ending (episode to confirm)",
+      "summary": "He asks about a sentence she left unfinished, and she whispers a secret in reply. The sources do not say what it was.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Anis: Sparkling Summer story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Anis:_Sparkling_Summer/Story",
+          "accessed": "2026-12-28"
+        },
+        {
+          "kind": "wiki",
+          "ref": "nikke.gg: bond story summary",
+          "url": "https://nikke.gg/anis-sparkling-summer-lore-and-bond-story-summary/",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Anis: Sparkling Summer, cave scenes (episode to confirm)",
+      "summary": "Stuck in a cave together, they hold hands and a frightened Anis clings to him.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Anis: Sparkling Summer story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Anis:_Sparkling_Summer/Story",
+          "accessed": "2026-12-28"
+        },
+        {
+          "kind": "wiki",
+          "ref": "nikke.gg: bond story summary",
+          "url": "https://nikke.gg/anis-sparkling-summer-lore-and-bond-story-summary/",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

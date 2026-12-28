@@ -6,6 +6,9 @@ export type Moment = CollectionEntry<'commander'>['data']['moments'][number];
 /** Only verified moments with real evidence affect the tier. */
 export const counts = (m: Moment) => m.verified && m.type !== 'fan_theory';
 
+/** Waiting for someone to check the scene in the game. */
+export const awaiting = (m: Moment) => !m.verified && m.type !== 'fan_theory';
+
 const rank = (id: TierId) => TIERS.findIndex((t) => t.id === id);
 
 export function tierOf(moments: Moment[]): TierId {
@@ -30,12 +33,15 @@ export async function getRoster() {
   return nikkes
     .map(({ id, data }) => {
       const file = files.get(id);
+      // Unchecked leads must not read as "nothing happened"
+      const pending = !!file && !file.moments.some(counts) && file.moments.some(awaiting);
       return {
         id,
         ...data,
         moments: file?.moments ?? [],
-        // null = untracked, or tracked but nobody has reviewed it yet
-        tier: file ? tierOf(file.moments) : null,
+        pending,
+        // null = untracked, not reviewed yet, or pending
+        tier: file && !pending ? tierOf(file.moments) : null,
       };
     })
     .sort((a, b) => a.name.localeCompare(b.name));

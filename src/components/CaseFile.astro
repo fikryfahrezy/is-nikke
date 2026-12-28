@@ -15,11 +15,13 @@ const facts = [nikke.squad, nikke.manufacturer, nikke.weapon].filter(Boolean).jo
     <p class="muted">{facts}</p>
     {tier && <p class="stamp" data-tier={tier.id}><b>{tier.id}</b> {tier.name}</p>}
     {!nikke.tracked && <p>Not part of the tracker.</p>}
-    {nikke.tracked && !tier && <p>Not reviewed yet.</p>}
+    {nikke.pending && <p class="stamp" data-tier="pending">Under review</p>}
+    {nikke.tracked && !tier && !nikke.pending && <p>Not reviewed yet.</p>}
     {nikke.placeholder && <p class="sample">Placeholder data, not a real character</p>}
   </div>
 </div>
 {tier && nikke.moments.length === 0 && <p>Reviewed. Nothing to report, Commander.</p>}
+{nikke.pending && <p>These leads come from fan sources and have not been checked in the game yet.</p>}
 {nikke.moments.length > 0 && (
   <ol class="moments">
     {nikke.moments.map((m) => (

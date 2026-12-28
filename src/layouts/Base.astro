@@ -8,6 +8,8 @@ import '../styles/global.css';
 interface Props { title: string; description?: string }
 const { title, description = 'Unofficial NIKKE trivia, filed with receipts.' } = Astro.props;
 const path = Astro.url.pathname;
+const url = new URL(path, Astro.site);
+const image = new URL('/og.png', Astro.site);
 const nav = [
   { href: '/', label: 'Case files', on: path === '/' },
   { href: '/commander/', label: 'Commander relations', on: path.startsWith('/commander') },
@@ -21,7 +23,18 @@ const nav = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title} | Is Nikke?</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={new URL(path, Astro.site)} />
+    <link rel="canonical" href={url} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Is Nikke?" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:image" content={image} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Is Nikke? Trivia with receipts" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   </head>
   <body>
@@ -35,6 +48,7 @@ const nav = [
     <main id="main"><slot /></main>
     <footer>
       <p>Mature themes and story spoilers.</p>
+      <p>GODDESS OF VICTORY: NIKKE is owned by SHIFT UP.</p>
       <p>Unofficial fan site, not affiliated with Shift Up or Level Infinite.</p>
     </footer>
   </body>

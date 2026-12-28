@@ -13,10 +13,14 @@ Unofficial NIKKE trivia site built with Astro.
 
 The tier is calculated from the highest `verified` moment that is not a `fan_theory`. The build fails if a moment has no source, or if an untracked character has a trivia file. Keep summaries short and non-explicit.
 
-Delete the `sample-*.json` files in both folders before launch.
+Characters whose only leads are unverified show as "Under review". Check the scene in the game, correct the entry, then set `verified` to `true`.
 
-## Deploying to Cloudflare Pages
+If the site address changes, update `astro.config.mjs` and `public/robots.txt`.
+
+## Deploying to Cloudflare Workers
+
+`wrangler.jsonc` publishes `dist/` as static files.
 
 - Build command: `bun run build`
-- Output folder: `dist`
+- Deploy command: `npx wrangler deploy`
 - Variables: `BUN_VERSION` (match `bun --version`) and `NODE_VERSION` (22.23.4 or newer, Astro runs on Node)

@@ -1,0 +1,38 @@
+{
+  "moments": [
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "main_story",
+      "location": "Chapter 50, near the end",
+      "summary": "They kiss through a pane of glass, so their lips never actually touch.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "TV Tropes: Marian",
+          "url": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/GoddessOfVictoryNIKKEMarian",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "romance",
+      "type": "stated",
+      "where": "event_story",
+      "location": "Maria-n event",
+      "summary": "The event makes their romance explicit and nearly ends in marriage.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "TV Tropes: Marian",
+          "url": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/GoddessOfVictoryNIKKEMarian",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "moments": [
+    {
+      "act": "romance",
+      "type": "implied",
+      "where": "bond_story",
+      "location": "Episode 5 (Utopia)",
+      "summary": "Over drinks, Scarlet half-admits what their days together meant to her.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Scarlet story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Scarlet/Story",
+          "accessed": "2026-12-28"
+        },
+        {
+          "kind": "wiki",
+          "ref": "nikke.gg: Scarlet bond stories",
+          "url": "https://nikke.gg/scarlet-lore-and-bond-stories/",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5 (Utopia)",
+      "summary": "The story closes with the Commander resting against her shoulder.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Scarlet story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Scarlet/Story",
+          "accessed": "2026-12-28"
+        },
+        {
+          "kind": "wiki",
+          "ref": "nikke.gg: Scarlet bond stories",
+          "url": "https://nikke.gg/scarlet-lore-and-bond-stories/",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}
