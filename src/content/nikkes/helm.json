@@ -1,7 +1,6 @@
 {
   "name": "Helm",
   "squad": "Aegis",
-  "tracked": true,
   "manufacturer": "Elysion",
   "calls": [
     "Subordinate"

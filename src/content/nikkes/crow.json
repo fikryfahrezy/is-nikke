@@ -2,7 +2,6 @@
   "name": "Crow",
   "squad": "Exotic",
   "manufacturer": "Missilis",
-  "tracked": true,
   "calls": [
     "[name]"
   ]

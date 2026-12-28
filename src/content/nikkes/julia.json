@@ -2,7 +2,6 @@
   "name": "Julia",
   "squad": "Master Hand",
   "manufacturer": "Missilis",
-  "tracked": true,
   "calls": [
     "Conductor"
   ]

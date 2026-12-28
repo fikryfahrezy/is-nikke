@@ -2,7 +2,6 @@
   "name": "Noise",
   "squad": "Prima Donna",
   "manufacturer": "Tetra",
-  "tracked": true,
   "calls": [
     "Producer"
   ]

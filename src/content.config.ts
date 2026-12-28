@@ -15,8 +15,6 @@ const nikkes = defineCollection({
     weapon: z.string().optional(),
     // What she calls the Commander. "[name]" stands for the player's own name.
     calls: z.array(z.string().min(1)).min(1).optional(),
-    // Set to true by hand, only for characters who clearly look and act like adults.
-    tracked: z.boolean().default(false),
     placeholder: z.boolean().default(false),
   }),
 });
@@ -42,7 +40,6 @@ const commander = defineCollection({
         summary: z.string().min(1).max(280),
         condition: z.string().optional(),
         spoiler: z.boolean().default(true),
-        verified: z.boolean().default(false),
         sources: z.array(source).min(1, 'Every moment needs a source'),
       }),
     ),
@@ -61,7 +58,6 @@ const injuries = defineCollection({
     location: z.string().min(1),
     out_cold: z.boolean(),
     spoiler: z.boolean(),
-    verified: z.boolean().default(false),
     source,
   }),
 });

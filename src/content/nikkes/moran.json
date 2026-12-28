@@ -2,7 +2,6 @@
   "name": "Moran",
   "squad": "Underworld Queen",
   "manufacturer": "Tetra",
-  "tracked": true,
   "calls": [
     "Cadet"
   ]

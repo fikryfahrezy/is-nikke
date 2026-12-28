@@ -7,9 +7,9 @@ import Portrait from './Portrait.astro';
 
 interface Props { nikke: RosterEntry; heading?: 'h1' | 'h2'; headingId?: string }
 const { nikke, heading: H = 'h1', headingId } = Astro.props;
-const tier = TIERS.find((t) => t.id === nikke.tier);
-const calls = nikke.tracked ? (nikke.calls ?? []).map(label).join(', ') : '';
-const injuries = nikke.tracked ? (await getInjuries()).filter((i) => i.by.includes(nikke.id)) : [];
+const tier = TIERS.find((t) => t.id === nikke.tier)!;
+const calls = (nikke.calls ?? []).map(label).join(', ');
+const injuries = (await getInjuries()).filter((i) => i.by.includes(nikke.id));
 const facts = [nikke.squad, nikke.manufacturer, nikke.weapon].filter(Boolean).join(' / ');
 ---
 <div class="file-head">
@@ -18,13 +18,11 @@ const facts = [nikke.squad, nikke.manufacturer, nikke.weapon].filter(Boolean).jo
     <H id={headingId}>{nikke.name}</H>
     <p class="muted">{facts}</p>
     {calls && <p>Calls him: <strong>{calls}</strong></p>}
-    {tier && <p class="stamp" data-tier={tier.id}><b>{tier.id}</b> {tier.name}</p>}
-    {!nikke.tracked && <p>Not part of the tracker.</p>}
-    {nikke.tracked && !tier && <p>Not reviewed yet.</p>}
+    <p class="stamp" data-tier={tier.id}><b>{tier.id}</b> {tier.name}</p>
     {nikke.placeholder && <p class="sample">Placeholder data, not a real character</p>}
   </div>
 </div>
-{tier && nikke.moments.length === 0 && <p>Nothing romantic happened.</p>}
+{nikke.moments.length === 0 && <p>Nothing romantic happened.</p>}
 {nikke.moments.length > 0 && (
   <ol class="moments">
     {nikke.moments.map((m) => (
@@ -65,4 +63,4 @@ const facts = [nikke.squad, nikke.manufacturer, nikke.weapon].filter(Boolean).jo
     </ul>
   </section>
 )}
-{nikke.tracked && <p><a href={`/request/?character=${encodeURIComponent(nikke.name)}`}>Suggest a correction</a></p>}
+<p><a href={`/request/?character=${encodeURIComponent(nikke.name)}`}>Suggest a correction</a></p>

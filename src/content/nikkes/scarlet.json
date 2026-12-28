@@ -2,7 +2,6 @@
   "name": "Scarlet",
   "squad": "Pioneer",
   "manufacturer": "Pilgrim",
-  "tracked": true,
   "calls": [
     "My Lord"
   ]

@@ -10,7 +10,6 @@
     "location": "Isabel, Episode 5",
     "out_cold": true,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Isabel story",
@@ -29,7 +28,6 @@
     "location": "Scarlet, Episode 1",
     "out_cold": false,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Scarlet story",
@@ -48,7 +46,6 @@
     "location": "Nihilister, Episode 3",
     "out_cold": false,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Nihilister story",
@@ -68,7 +65,6 @@
     "location": "Chapter 23",
     "out_cold": true,
     "spoiler": true,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Crow story",
@@ -87,7 +83,6 @@
     "location": "Chapter 33",
     "out_cold": false,
     "spoiler": true,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Grave story",
@@ -106,7 +101,6 @@
     "location": "Chapter 26",
     "out_cold": false,
     "spoiler": true,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Red Hood story",
@@ -125,7 +119,6 @@
     "location": "Chapter 17",
     "out_cold": true,
     "spoiler": true,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Rapunzel story",
@@ -144,7 +137,6 @@
     "location": "Rosanna, Episodes 4 and 5",
     "out_cold": true,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Rosanna story",
@@ -163,7 +155,6 @@
     "location": "Isabel, Episode 1",
     "out_cold": true,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Isabel story",
@@ -182,7 +173,6 @@
     "location": "Mary, Episode 4",
     "out_cold": false,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Mary story",
@@ -201,7 +191,6 @@
     "location": "Mary, Episode 3",
     "out_cold": false,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Mary story",
@@ -220,7 +209,6 @@
     "location": "Viper, Episode 3",
     "out_cold": true,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Viper story",
@@ -239,7 +227,6 @@
     "location": "Emma, Episode 1",
     "out_cold": true,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Emma story",
@@ -258,7 +245,6 @@
     "location": "Emma: Tactical Upgrade, Episode 1",
     "out_cold": true,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Emma: Tactical Upgrade story",
@@ -277,7 +263,6 @@
     "location": "Guilty, Episode 3",
     "out_cold": true,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Guilty story",
@@ -296,7 +281,6 @@
     "location": "Miranda, Episodes 4 and 5",
     "out_cold": false,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Miranda story",
@@ -315,7 +299,6 @@
     "location": "Volume, Episode 3",
     "out_cold": true,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Volume story",
@@ -334,7 +317,6 @@
     "location": "Yulha, Episode 4",
     "out_cold": false,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Yulha story",
@@ -353,7 +335,6 @@
     "location": "Chapter 13",
     "out_cold": false,
     "spoiler": true,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Pepper story",
@@ -372,7 +353,6 @@
     "location": "Boom! The Ghost!",
     "out_cold": true,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Boom! The Ghost!",
@@ -391,7 +371,6 @@
     "location": "Maiden: Ice Rose, Episode 2",
     "out_cold": true,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Maiden: Ice Rose story",
@@ -410,7 +389,6 @@
     "location": "Velvet, Episode 1",
     "out_cold": true,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Velvet story",
@@ -429,7 +407,6 @@
     "location": "Velvet, Episode 4",
     "out_cold": true,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Velvet story",
@@ -448,7 +425,6 @@
     "location": "Blue Water Island",
     "out_cold": false,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Blue Water Island",
@@ -467,7 +443,6 @@
     "location": "Mary: Bay Goddess, Episode 2",
     "out_cold": false,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Mary: Bay Goddess story",
@@ -486,7 +461,6 @@
     "location": "Neve, Episode 4",
     "out_cold": true,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Neve story",
@@ -505,7 +479,6 @@
     "location": "Rapunzel, Episode 1",
     "out_cold": true,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Rapunzel story",
@@ -524,11 +497,428 @@
     "location": "Grave, Episode 1",
     "out_cold": false,
     "spoiler": false,
-    "verified": false,
     "source": {
       "kind": "wiki",
       "ref": "NIKKE Wiki: Grave story",
       "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Grave/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "29",
+    "cause": "hurt",
+    "by": [
+      "quency"
+    ],
+    "summary": "Dug him out of a cave-in, then kept slapping him to keep him awake. It didn't work.",
+    "where": "bond_story",
+    "location": "Quency, Episode 4",
+    "out_cold": true,
+    "spoiler": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Quency story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Quency/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "30",
+    "cause": "hurt",
+    "by": [
+      "milk"
+    ],
+    "summary": "Shot open a safe and set off its self-destruct. They jumped out of the building and he blacked out.",
+    "where": "bond_story",
+    "location": "Milk, Episode 1",
+    "out_cold": true,
+    "spoiler": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Milk story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Milk/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "31",
+    "cause": "collapsed",
+    "by": [
+      "rosanna"
+    ],
+    "summary": "Kept pouring him drinks. He woke up in a strange bed with his head throbbing.",
+    "where": "favorite_item",
+    "location": "Rosanna, Episode 2",
+    "out_cold": false,
+    "spoiler": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Rosanna story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rosanna/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "32",
+    "cause": "hostage",
+    "by": [
+      "trony",
+      "elegg",
+      "mast",
+      "guilty",
+      "quency"
+    ],
+    "summary": "Abducted him in an alley and tickled him until he passed out.",
+    "where": "event_story",
+    "location": "Romantic Valentine",
+    "out_cold": true,
+    "spoiler": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Romantic Valentine",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Romantic_Valentine",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "33",
+    "cause": "drugged",
+    "by": [
+      "privaty"
+    ],
+    "summary": "Baked him a chocolate cake. One bite sent him to the floor.",
+    "where": "event_story",
+    "location": "Perfect Maid",
+    "out_cold": false,
+    "spoiler": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Perfect Maid",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Perfect_Maid",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "34",
+    "cause": "hurt",
+    "by": [
+      "A stray grenade"
+    ],
+    "summary": "Hit the Maid Cafe while he was eating cake. He ended up in the hospital.",
+    "where": "event_story",
+    "location": "Perfect Maid",
+    "out_cold": false,
+    "spoiler": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Perfect Maid",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Perfect_Maid",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "35",
+    "cause": "hurt",
+    "by": [
+      "rupee"
+    ],
+    "summary": "Caught him with her selfie stick in a relay race and hurt his shoulder.",
+    "where": "event_story",
+    "location": "Golden Coin Rush",
+    "out_cold": false,
+    "spoiler": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Golden Coin Rush",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Golden_Coin_Rush",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "36",
+    "cause": "collapsed",
+    "by": [
+      "rumani"
+    ],
+    "summary": "Trained him for three hours, until he could no longer move his legs.",
+    "where": "bond_story",
+    "location": "Rumani, Episode 2",
+    "out_cold": false,
+    "spoiler": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Rumani story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rumani/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "37",
+    "cause": "drugged",
+    "by": [
+      "soda"
+    ],
+    "summary": "Served him salsa instead of ketchup by mistake. He spent the day with a stomachache.",
+    "where": "bond_story",
+    "location": "Blanc, Episode 1",
+    "out_cold": false,
+    "spoiler": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Blanc story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Blanc/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "38",
+    "cause": "hurt",
+    "by": [
+      "yulha"
+    ],
+    "summary": "Went drinking with him. He woke up with bite marks on his neck and almost no memory of the night.",
+    "where": "bond_story",
+    "location": "Yulha, Episode 1",
+    "out_cold": false,
+    "spoiler": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Yulha story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Yulha/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "39",
+    "cause": "collapsed",
+    "by": [
+      "diesel"
+    ],
+    "summary": "Sang him lullabies for days, so badly that he could barely sleep.",
+    "where": "bond_story",
+    "location": "Diesel: Winter Sweets, Episode 4",
+    "out_cold": false,
+    "spoiler": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Diesel: Winter Sweets story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Diesel:_Winter_Sweets/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "40",
+    "cause": "hostage",
+    "by": [
+      "dorothy"
+    ],
+    "summary": "Fired a warning shot to shut him up, then aimed at his head.",
+    "where": "bond_story",
+    "location": "Dorothy, Episode 3",
+    "out_cold": false,
+    "spoiler": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Dorothy story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Dorothy/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "41",
+    "cause": "hostage",
+    "by": [
+      "harran"
+    ],
+    "summary": "Watched him dangle ten stories up and told him to choose between her and death.",
+    "where": "bond_story",
+    "location": "Harran, Episode 4",
+    "out_cold": false,
+    "spoiler": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Harran story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Harran/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "42",
+    "cause": "collapsed",
+    "by": [
+      "sugar"
+    ],
+    "summary": "Had him dig through trash for hours to find coffee, until his back ached and his vision blurred.",
+    "where": "bond_story",
+    "location": "Sugar, Episode 3",
+    "out_cold": false,
+    "spoiler": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Sugar story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Sugar/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "43",
+    "cause": "hurt",
+    "by": [
+      "mihara"
+    ],
+    "summary": "Tortured him on Syuen's orders.",
+    "where": "bond_story",
+    "location": "Emma, Episode 1",
+    "out_cold": false,
+    "spoiler": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Emma story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Emma/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "44",
+    "cause": "collapsed",
+    "by": [
+      "phantom"
+    ],
+    "summary": "Gave him a parachute that didn't open. He passed out before he reached the ground.",
+    "where": "bond_story",
+    "location": "Delta: Ninja Thief, Episodes 4 and 5",
+    "out_cold": true,
+    "spoiler": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Delta: Ninja Thief story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Delta:_Ninja_Thief/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "45",
+    "cause": "hurt",
+    "by": [
+      "A terrorist"
+    ],
+    "summary": "Begged him for help on a flooding ship, then grabbed him and set off a bomb.",
+    "where": "bond_story",
+    "location": "Helm, Episode 5",
+    "out_cold": true,
+    "spoiler": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Helm story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Helm/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "46",
+    "cause": "hurt",
+    "by": [
+      "Unknown"
+    ],
+    "summary": "Came back from a mission with an injured arm and spent over a week in the hospital.",
+    "where": "bond_story",
+    "location": "Pepper, Episode 1",
+    "out_cold": false,
+    "spoiler": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Pepper story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Pepper/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "47",
+    "cause": "own_fault",
+    "by": [
+      "Himself"
+    ],
+    "summary": "Bent over after a shower and couldn't get back up.",
+    "where": "bond_story",
+    "location": "Rumani, Episode 1",
+    "out_cold": false,
+    "spoiler": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Rumani story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rumani/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "48",
+    "cause": "collapsed",
+    "by": [
+      "The surface"
+    ],
+    "summary": "Walked for days on a diet of rats and bugs. He could barely stay conscious or keep food down.",
+    "where": "bond_story",
+    "location": "Snow White, Episode 4",
+    "out_cold": false,
+    "spoiler": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Snow White story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Snow_White/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "49",
+    "cause": "collapsed",
+    "by": [
+      "harran"
+    ],
+    "summary": "Left him to hold off Raptures all night as a test. He passed out standing up.",
+    "where": "main_story",
+    "location": "Chapter 19",
+    "out_cold": true,
+    "spoiler": true,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Harran story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Harran/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "50",
+    "cause": "shot",
+    "by": [
+      "Raptures"
+    ],
+    "summary": "Pushed Laplace out of the way and took a shot to the torso.",
+    "where": "main_story",
+    "location": "Chapter 18",
+    "out_cold": false,
+    "spoiler": true,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Laplace story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Laplace/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "51",
+    "cause": "hurt",
+    "by": [
+      "crow"
+    ],
+    "summary": "Kneed him in the stomach to break free.",
+    "where": "main_story",
+    "location": "Chapter 24",
+    "out_cold": false,
+    "spoiler": true,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Crow story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Crow/Story",
       "accessed": "2026-12-28"
     }
   }

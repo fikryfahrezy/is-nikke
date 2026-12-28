@@ -2,7 +2,6 @@
   "name": "Makima",
   "squad": "Devil Hunter",
   "manufacturer": "Abnormal",
-  "tracked": true,
   "calls": [
     "Commander"
   ]

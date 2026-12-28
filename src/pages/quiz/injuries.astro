@@ -5,7 +5,7 @@ import { getRoster } from '../../lib/commander';
 import { getInjuries } from '../../lib/injuries';
 
 const title = 'Who did this to him?';
-const names = new Map((await getRoster()).filter((n) => n.tracked).map((n) => [n.id, n.name]));
+const names = new Map((await getRoster()).map((n) => [n.id, n.name]));
 // Only incidents with a character to blame, and no main story spoilers.
 const items = (await getInjuries())
   .filter((i) => !i.spoiler && i.by.every((b) => names.has(b)))

@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { getRoster } from '../lib/commander';
-const roster = (await getRoster()).filter((n) => n.tier);
+const roster = await getRoster();
 const injuries = await getCollection('injuries');
 const named = roster.filter((n) => n.calls);
 ---

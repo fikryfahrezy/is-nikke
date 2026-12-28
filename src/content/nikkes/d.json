@@ -2,7 +2,6 @@
   "name": "D",
   "squad": "Perilous Siege",
   "manufacturer": "Elysion",
-  "tracked": true,
   "calls": [
     "[name]",
     "Honey"

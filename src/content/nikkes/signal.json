@@ -2,7 +2,6 @@
   "name": "Signal",
   "squad": "The Scouts",
   "manufacturer": "Elysion",
-  "tracked": true,
   "calls": [
     "Commander"
   ]

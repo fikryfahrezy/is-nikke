@@ -8,15 +8,13 @@ Unofficial NIKKE trivia site built with Astro.
 
 ## Adding a character
 
-1. Add `src/content/nikkes/<id>.json`. `tracked` defaults to `false`; set it to `true` only for characters who clearly look and act like adults.
-2. For tracked characters, add `src/content/trivia/commander/<id>.json` with a `moments` list. An empty list means "reviewed, nothing happened".
+1. Add `src/content/nikkes/<id>.json`.
+2. If something happened with the Commander, add `src/content/trivia/commander/<id>.json` with a `moments` list. Without moments, the character is ranked "Strictly business".
 3. Optional: `calls` lists what she calls the Commander, for the Nicknames page and the quiz. Use `[name]` for the player's own name.
 
 The Commander's injuries are in `src/content/trivia/injuries.json`. `by` takes character ids or plain text.
 
-The tier is calculated from the highest `verified` moment, ignoring any `fan_theory`. The build fails if a moment has no source, or if an untracked character has a trivia file. Keep summaries short and non-explicit.
-
-Characters with only unverified moments get a provisional tier. Check the scene in the game, correct the entry, then set `verified` to `true`.
+The tier is calculated from the highest moment, ignoring any `fan_theory`. The build fails if a moment has no source, or if a trivia file has no matching character. Keep summaries short and non-explicit.
 
 If the site address changes, update `astro.config.mjs` and `public/robots.txt`.
 

@@ -2,7 +2,6 @@
   "name": "Yulha",
   "squad": "Triangle",
   "manufacturer": "Tetra",
-  "tracked": true,
   "calls": [
     "Newbie"
   ]

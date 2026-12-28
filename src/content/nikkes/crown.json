@@ -2,7 +2,6 @@
   "name": "Crown",
   "squad": "White Knight",
   "manufacturer": "Pilgrim",
-  "tracked": true,
   "calls": [
     "Advisor"
   ]

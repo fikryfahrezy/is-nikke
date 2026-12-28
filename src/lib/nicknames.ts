@@ -9,8 +9,7 @@ export const label = (call: string) =>
 /** Every nickname with the characters who use it. */
 export async function getNicknames() {
   const groups = new Map<string, { id: string; name: string }[]>();
-  for (const { id, name, tracked, calls } of await getRoster()) {
-    if (!tracked) continue;
+  for (const { id, name, calls } of await getRoster()) {
     for (const call of (calls ?? []).map(label)) {
       groups.set(call, [...(groups.get(call) ?? []), { id, name }]);
     }

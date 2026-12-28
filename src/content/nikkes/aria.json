@@ -2,7 +2,6 @@
   "name": "Aria",
   "squad": "Prima Donna",
   "manufacturer": "Tetra",
-  "tracked": true,
   "calls": [
     "Maestro"
   ]

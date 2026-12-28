@@ -2,7 +2,6 @@
   "name": "Exia",
   "squad": "Protocol",
   "manufacturer": "Tetra",
-  "tracked": true,
   "calls": [
     "Noob"
   ]

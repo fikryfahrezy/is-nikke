@@ -3,11 +3,9 @@ import { ACTS, TIERS, type TierId } from './labels';
 
 export type Moment = CollectionEntry<'commander'>['data']['moments'][number];
 
-/** The moments that decide the tier: verified ones, or unverified leads if there are none. */
+/** The moments that decide the tier: everything except fan theories. */
 export function deciding(moments: Moment[]): Moment[] {
-  const evidence = moments.filter((m) => m.type !== 'fan_theory');
-  const verified = evidence.filter((m) => m.verified);
-  return verified.length > 0 ? verified : evidence;
+  return moments.filter((m) => m.type !== 'fan_theory');
 }
 
 const rank = (id: TierId) => TIERS.findIndex((t) => t.id === id);
@@ -24,22 +22,14 @@ export async function getRoster() {
   const files = new Map((await getCollection('commander')).map((f) => [f.id, f.data]));
 
   for (const id of files.keys()) {
-    const nikke = nikkes.find((n) => n.id === id);
-    if (!nikke) throw new Error(`trivia/commander/${id}.json has no matching nikkes/${id}.json`);
-    if (!nikke.data.tracked)
-      throw new Error(`${id} is not tracked, so trivia/commander/${id}.json must not exist`);
+    if (!nikkes.some((n) => n.id === id))
+      throw new Error(`trivia/commander/${id}.json has no matching nikkes/${id}.json`);
   }
 
   return nikkes
     .map(({ id, data }) => {
-      const file = files.get(id);
-      return {
-        id,
-        ...data,
-        moments: file?.moments ?? [],
-        // null = untracked or not reviewed yet
-        tier: file ? tierOf(file.moments) : null,
-      };
+      const moments = files.get(id)?.moments ?? [];
+      return { id, ...data, moments, tier: tierOf(moments) };
     })
     .sort((a, b) => a.name.localeCompare(b.name));
 }

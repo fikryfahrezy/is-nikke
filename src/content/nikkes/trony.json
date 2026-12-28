@@ -2,7 +2,6 @@
   "name": "Trony",
   "squad": "Electric Shock",
   "manufacturer": "Missilis",
-  "tracked": true,
   "calls": [
     "Commander"
   ]

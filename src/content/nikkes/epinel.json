@@ -2,7 +2,6 @@
   "name": "Epinel",
   "squad": "Nepenthe",
   "manufacturer": "Missilis",
-  "tracked": true,
   "calls": [
     "Coach"
   ]

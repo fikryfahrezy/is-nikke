@@ -7,10 +7,8 @@ export async function getStaticPaths() {
   return (await getRoster()).map((nikke) => ({ params: { nikke: nikke.id }, props: { nikke } }));
 }
 const { nikke } = Astro.props;
-const title = nikke.tracked ? `${nikke.name} and the Commander` : nikke.name;
-const description = nikke.tracked
-  ? `What happened between ${nikke.name} and the Commander in NIKKE.`
-  : `${nikke.name} profile.`;
+const title = `${nikke.name} and the Commander`;
+const description = `What happened between ${nikke.name} and the Commander in NIKKE.`;
 ---
 <Base title={title} description={description}>
   <p><a href="/commander/">Back to the tier list</a></p>

@@ -2,7 +2,6 @@
   "name": "Milk",
   "squad": "Cafe Sweety",
   "manufacturer": "Tetra",
-  "tracked": true,
   "calls": [
     "Pal"
   ]

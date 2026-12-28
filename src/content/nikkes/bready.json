@@ -2,7 +2,6 @@
   "name": "Bready",
   "squad": "Cooking Oil",
   "manufacturer": "Tetra",
-  "tracked": true,
   "calls": [
     "Bonne Bouche"
   ]

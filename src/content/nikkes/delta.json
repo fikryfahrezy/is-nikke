@@ -2,7 +2,6 @@
   "name": "Delta",
   "squad": "The Scouts",
   "manufacturer": "Elysion",
-  "tracked": true,
   "calls": [
     "Commander"
   ]

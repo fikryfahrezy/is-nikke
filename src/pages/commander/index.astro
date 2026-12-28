@@ -6,10 +6,8 @@ import { deciding, getRoster } from '../../lib/commander';
 import { ACTS, EVIDENCE, PLACES, TIERS } from '../../lib/labels';
 
 const roster = await getRoster();
-const ranked = roster.filter((n) => n.tier);
-const others = roster.filter((n) => !n.tier);
 // Filters look only at the moments that put a Nikke in her tier.
-const inTier = (n: (typeof ranked)[number]) =>
+const inTier = (n: (typeof roster)[number]) =>
   deciding(n.moments).filter((m) => ACTS[m.act].tier === n.tier);
 const evidence = Object.entries(EVIDENCE).filter(([k]) => k !== 'fan_theory');
 ---
@@ -29,7 +27,7 @@ const evidence = Object.entries(EVIDENCE).filter(([k]) => k !== 'fan_theory');
   <p id="status" class="muted" role="status"></p>
 
   {TIERS.map((t) => {
-    const members = ranked.filter((n) => n.tier === t.id);
+    const members = roster.filter((n) => n.tier === t.id);
     return (
       <section class="tier" data-tier={t.id} aria-labelledby={`tier-${t.id}`}>
         <div class="tier-label">
@@ -53,14 +51,7 @@ const evidence = Object.entries(EVIDENCE).filter(([k]) => k !== 'fan_theory');
     );
   })}
 
-  {others.length > 0 && (
-    <section class="others">
-      <h2>Other profiles</h2>
-      <ul>{others.map((n) => <li><a href={`/commander/${n.id}/`}>{n.name}</a></li>)}</ul>
-    </section>
-  )}
-
-  {ranked.map((n) => (
+  {roster.map((n) => (
     <dialog id={`file-${n.id}`} aria-labelledby={`title-${n.id}`}>
       <div class="file">
         <form method="dialog"><button class="close" aria-label="Close">Close</button></form>
