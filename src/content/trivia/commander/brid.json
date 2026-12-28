@@ -1,0 +1,38 @@
+{
+  "moments": [
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "They kiss on the train at sunrise.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Brid story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Brid/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 4",
+      "summary": "He kisses her while they clean the train.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Brid story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Brid/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

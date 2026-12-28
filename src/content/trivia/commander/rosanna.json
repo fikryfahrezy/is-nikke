@@ -1,0 +1,38 @@
+{
+  "moments": [
+    {
+      "act": "slept_together",
+      "type": "implied",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She visits him in the hospital and the scene cuts away as they undress.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Rosanna story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rosanna/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "romance",
+      "type": "stated",
+      "where": "bond_story",
+      "location": "Episode 4",
+      "summary": "She confesses and he accepts.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Rosanna story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rosanna/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She kisses his neck, and he kisses her on the lips.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Mihara story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Mihara/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

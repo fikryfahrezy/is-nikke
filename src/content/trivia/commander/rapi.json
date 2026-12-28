@@ -1,11 +1,28 @@
 {
   "moments": [
     {
+      "act": "romance",
+      "type": "stated",
+      "where": "main_story",
+      "location": "Chapter 26",
+      "summary": "Red Hood tells the Commander that Rapi is in love with him.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Red Hood story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Red_Hood/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
       "act": "close_contact",
       "type": "shown",
       "where": "bond_story",
-      "location": "Rapi: Red Hood, Episode 5 (A Desire to Hug)",
-      "summary": "After a night out drinking, Rapi asks for a hug and the Commander agrees.",
+      "location": "Rapi: Red Hood, Episode 5",
+      "summary": "Rapi asks for a hug, and he doesn't want to let go.",
       "spoiler": true,
       "verified": false,
       "sources": [
@@ -19,6 +36,23 @@
           "kind": "video",
           "ref": "YouTube: Rapi: Red Hood Bond 5",
           "url": "https://www.youtube.com/watch?v=gVL7SANbc-c",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Rapi: Red Hood, Episode 2",
+      "summary": "They hold hands on a walk to the mall.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Rapi: Red Hood story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rapi:_Red_Hood/Story",
           "accessed": "2026-12-28"
         }
       ]

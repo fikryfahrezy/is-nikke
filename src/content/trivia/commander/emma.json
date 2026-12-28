@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "close_contact",
+      "type": "implied",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She gives him an oil massage and later joins him in the shower.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Emma story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Emma/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

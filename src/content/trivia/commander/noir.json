@@ -1,0 +1,38 @@
+{
+  "moments": [
+    {
+      "act": "slept_together",
+      "type": "implied",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "They start dating and spend the whole night alone in the studio.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Noir story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Noir/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 4",
+      "summary": "He kisses her after some champagne.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Noir story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Noir/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

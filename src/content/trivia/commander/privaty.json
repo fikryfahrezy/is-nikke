@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "favorite_item",
+      "location": "Episode 6",
+      "summary": "They hold hands, and he promises to always help her.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Privaty story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Privaty/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

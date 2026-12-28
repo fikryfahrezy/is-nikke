@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She kisses him as a test and decides it has no effect.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Maxwell story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Maxwell/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

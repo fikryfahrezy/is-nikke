@@ -27,6 +27,7 @@ export const EVIDENCE = {
 export const PLACES = {
   main_story: 'Main story',
   bond_story: 'Bond story',
+  favorite_item: 'Favorite Item story',
   event_story: 'Event story',
   blabla: 'Blabla message',
   outpost: 'Outpost / lobby',

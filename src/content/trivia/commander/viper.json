@@ -1,0 +1,38 @@
+{
+  "moments": [
+    {
+      "act": "romance",
+      "type": "stated",
+      "where": "main_story",
+      "location": "Chapter 24",
+      "summary": "Viper realizes she is in love with him.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Viper story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Viper/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "romance",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 2",
+      "summary": "They go to a movie and dinner before a mission.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Viper story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Viper/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

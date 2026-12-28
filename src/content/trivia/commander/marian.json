@@ -16,23 +16,6 @@
           "accessed": "2026-12-28"
         }
       ]
-    },
-    {
-      "act": "romance",
-      "type": "stated",
-      "where": "event_story",
-      "location": "Maria-n event",
-      "summary": "They nearly get married.",
-      "spoiler": true,
-      "verified": false,
-      "sources": [
-        {
-          "kind": "wiki",
-          "ref": "TV Tropes: Marian",
-          "url": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/GoddessOfVictoryNIKKEMarian",
-          "accessed": "2026-12-28"
-        }
-      ]
     }
   ]
 }

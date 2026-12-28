@@ -1,0 +1,38 @@
+{
+  "moments": [
+    {
+      "act": "slept_together",
+      "type": "implied",
+      "where": "bond_story",
+      "location": "Mary: Bay Goddess, Episode 5",
+      "summary": "Once he recovers, Mary stops holding back. Two hours later they agree to keep it secret.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Mary: Bay Goddess story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Mary:_Bay_Goddess/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Mary: Bay Goddess, Episode 5",
+      "summary": "She kisses him goodnight after he says he wants to be special to her.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Mary: Bay Goddess story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Mary:_Bay_Goddess/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

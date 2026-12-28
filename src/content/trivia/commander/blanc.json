@@ -1,0 +1,38 @@
+{
+  "moments": [
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 4",
+      "summary": "They kiss to test her luck on a capsule machine.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Blanc story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Blanc/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "romance",
+      "type": "stated",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "They admit they like each other.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Blanc story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Blanc/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "moments": [
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She holds his head and presses her forehead to his.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Rapunzel story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rapunzel/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "flirting",
+      "type": "stated",
+      "where": "bond_story",
+      "location": "Episode 2",
+      "summary": "He overhears her confess to fantasies about him.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Rapunzel story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rapunzel/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}
