@@ -1,0 +1,34 @@
+{
+  "moments": [
+    {
+      "act": "slept_together",
+      "type": "implied",
+      "where": "bond_story",
+      "location": "Episode 0",
+      "summary": "Sample entry: the evening ends on a fade-out.",
+      "spoiler": true,
+      "verified": true,
+      "sources": [
+        {
+          "kind": "in_game",
+          "ref": "Placeholder source, replace with a real chapter"
+        }
+      ]
+    },
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "event_story",
+      "location": "Sample event, part 2",
+      "summary": "Sample entry: a kiss on screen.",
+      "spoiler": true,
+      "verified": true,
+      "sources": [
+        {
+          "kind": "in_game",
+          "ref": "Placeholder source, replace with a real chapter"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import { getRoster } from '../lib/commander';
+const filed = (await getRoster()).filter((n) => n.tier).length;
+---
+<Base title="Case files">
+  <h1>Case files</h1>
+  <p class="lead">NIKKE trivia nobody asked for, with sources.</p>
+  <div class="hub">
+    <a class="panel case" href="/commander/">
+      <h2>Commander relations</h2>
+      <p>What has the Commander actually done with each Nikke? Ranked from slept together to strictly business.</p>
+      <p class="muted">{filed} files open</p>
+    </a>
+    <div class="panel case soon">
+      <h2>Next case</h2>
+      <p>More trivia is on the way.</p>
+      <p class="muted">Coming soon</p>
+    </div>
+  </div>
+</Base>

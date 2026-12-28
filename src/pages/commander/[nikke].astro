@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import CaseFile from '../../components/CaseFile.astro';
+import { getRoster } from '../../lib/commander';
+
+export async function getStaticPaths() {
+  return (await getRoster()).map((nikke) => ({ params: { nikke: nikke.id }, props: { nikke } }));
+}
+const { nikke } = Astro.props;
+---
+<Base title={nikke.name}>
+  <p><a href="/commander/">Back to the tier list</a></p>
+  <article class="panel file"><CaseFile nikke={nikke} /></article>
+</Base>

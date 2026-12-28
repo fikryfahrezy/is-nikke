@@ -1,0 +1,8 @@
+{
+  "name": "Sample Foxtrot",
+  "squad": "Sample Squad",
+  "manufacturer": "Sample Maker",
+  "weapon": "MG",
+  "tracked": true,
+  "placeholder": true
+}

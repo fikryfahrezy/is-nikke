@@ -1,0 +1,8 @@
+{
+  "name": "Sample Golf",
+  "squad": "Sample Squad",
+  "manufacturer": "Sample Maker",
+  "weapon": "AR",
+  "tracked": true,
+  "placeholder": true
+}

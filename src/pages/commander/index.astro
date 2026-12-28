@@ -1,0 +1,119 @@
+---
+import Base from '../../layouts/Base.astro';
+import CaseFile from '../../components/CaseFile.astro';
+import Portrait from '../../components/Portrait.astro';
+import { counts, getRoster } from '../../lib/commander';
+import { ACTS, EVIDENCE, PLACES, TIERS } from '../../lib/labels';
+
+const roster = await getRoster();
+const ranked = roster.filter((n) => n.tier);
+const others = roster.filter((n) => !n.tier);
+// Filters look only at the moments that put a Nikke in her tier.
+const deciding = (n: (typeof ranked)[number]) =>
+  n.moments.filter((m) => counts(m) && ACTS[m.act].tier === n.tier);
+const evidence = Object.entries(EVIDENCE).filter(([k]) => k !== 'fan_theory');
+---
+<Base title="Commander relations" description="A sourced tier list of the Commander's canon relationships in NIKKE.">
+  <h1>Commander relations</h1>
+  <p class="lead">Ranked by the furthest thing that verifiably happened. Pick a card to see the evidence.</p>
+
+  <form class="filters panel" id="filters" role="search">
+    <label>Name <input type="search" name="q" placeholder="Search Nikke name" autocomplete="off" /></label>
+    <label>Evidence
+      <select name="type"><option value="">All</option>{evidence.map(([k, v]) => <option value={k}>{v}</option>)}</select>
+    </label>
+    <label>Where
+      <select name="where"><option value="">All</option>{Object.entries(PLACES).map(([k, v]) => <option value={k}>{v}</option>)}</select>
+    </label>
+    <button type="reset">Reset</button>
+  </form>
+  <p id="status" class="muted" role="status"></p>
+
+  {TIERS.map((t) => {
+    const members = ranked.filter((n) => n.tier === t.id);
+    return (
+      <section class="tier" data-tier={t.id} aria-labelledby={`tier-${t.id}`}>
+        <div class="tier-label">
+          <span class="letter" aria-hidden="true">{t.id}</span>
+          <div><h2 id={`tier-${t.id}`}>{t.name}</h2><p>{t.note}</p></div>
+        </div>
+        <ul class="cards">
+          {members.map((n) => (
+            <li
+              data-name={n.name.toLowerCase()}
+              data-moments={JSON.stringify(deciding(n).map((m) => [m.type, m.where]))}
+            >
+              <a class="card" href={`/commander/${n.id}/`} data-open={`file-${n.id}`}>
+                <Portrait name={n.name} /><span class="card-name">{n.name}</span>
+              </a>
+            </li>
+          ))}
+          <li class="empty" hidden={members.length > 0}>No files here</li>
+        </ul>
+      </section>
+    );
+  })}
+
+  {others.length > 0 && (
+    <section class="others">
+      <h2>Other profiles</h2>
+      <ul>{others.map((n) => <li><a href={`/commander/${n.id}/`}>{n.name}</a></li>)}</ul>
+    </section>
+  )}
+
+  {ranked.map((n) => (
+    <dialog id={`file-${n.id}`} aria-labelledby={`title-${n.id}`}>
+      <div class="file">
+        <form method="dialog"><button class="close" aria-label="Close">Close</button></form>
+        <CaseFile nikke={n} heading="h2" headingId={`title-${n.id}`} />
+        <p><a href={`/commander/${n.id}/`}>Open full page</a></p>
+      </div>
+    </dialog>
+  ))}
+</Base>
+
+<script>
+  // Cards are normal links, so they still work without JavaScript or in a new tab.
+  document.querySelectorAll<HTMLAnchorElement>('[data-open]').forEach((card) => {
+    card.addEventListener('click', (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const dialog = document.getElementById(card.dataset.open!) as HTMLDialogElement | null;
+      if (!dialog) return;
+      e.preventDefault();
+      dialog.showModal();
+    });
+  });
+  document.querySelectorAll('dialog').forEach((d) => {
+    d.addEventListener('click', (e) => e.target === d && d.close());
+    d.addEventListener('close', () => d.querySelectorAll('details').forEach((x) => (x.open = false)));
+  });
+
+  const form = document.querySelector<HTMLFormElement>('#filters')!;
+  const status = document.querySelector('#status')!;
+  function apply() {
+    const f = new FormData(form);
+    const q = String(f.get('q')).trim().toLowerCase();
+    const type = f.get('type');
+    const where = f.get('where');
+    let shown = 0;
+    document.querySelectorAll('.tier').forEach((tier) => {
+      let here = 0;
+      tier.querySelectorAll<HTMLElement>('li[data-name]').forEach((li) => {
+        const moments: [string, string][] = JSON.parse(li.dataset.moments!);
+        const match =
+          li.dataset.name!.includes(q) &&
+          ((!type && !where) ||
+            moments.some(([t, w]) => (!type || t === type) && (!where || w === where)));
+        li.hidden = !match;
+        if (match) here++;
+      });
+      tier.querySelector<HTMLElement>('.empty')!.hidden = here > 0;
+      shown += here;
+    });
+    status.textContent = `${shown} ${shown === 1 ? 'file' : 'files'} shown`;
+  }
+  form.addEventListener('input', apply);
+  form.addEventListener('submit', (e) => e.preventDefault());
+  form.addEventListener('reset', () => setTimeout(apply));
+  apply();
+</script>

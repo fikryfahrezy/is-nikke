@@ -1,0 +1,34 @@
+{
+  "moments": [
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "costume_story",
+      "location": "Scene 0",
+      "summary": "Sample entry: a long hug.",
+      "spoiler": false,
+      "verified": true,
+      "sources": [
+        {
+          "kind": "in_game",
+          "ref": "Placeholder source, replace with a real chapter"
+        }
+      ]
+    },
+    {
+      "act": "kiss",
+      "type": "stated",
+      "where": "event_story",
+      "location": "Sample event",
+      "summary": "Sample entry: not verified yet, so it does not raise the tier.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "in_game",
+          "ref": "Placeholder source, replace with a real chapter"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+---
+import '@fontsource/oswald/500.css';
+import '@fontsource/oswald/700.css';
+import '@fontsource/inter/400.css';
+import '@fontsource/inter/600.css';
+import '../styles/global.css';
+
+interface Props { title: string; description?: string }
+const { title, description = 'Unofficial NIKKE trivia, filed with receipts.' } = Astro.props;
+const path = Astro.url.pathname;
+const nav = [
+  { href: '/', label: 'Case files', on: path === '/' },
+  { href: '/commander/', label: 'Commander relations', on: path.startsWith('/commander') },
+  { href: '/about/', label: 'About', on: path.startsWith('/about') },
+];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} | Is Nikke?</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={new URL(path, Astro.site)} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <a class="brand" href="/">IS NIKKE<b>?</b></a>
+      <nav aria-label="Main">
+        {nav.map((n) => <a href={n.href} aria-current={n.on ? 'page' : undefined}>{n.label}</a>)}
+      </nav>
+    </header>
+    <main id="main"><slot /></main>
+    <footer>
+      <p>Mature themes and story spoilers.</p>
+      <p>Unofficial fan site, not affiliated with Shift Up or Level Infinite.</p>
+    </footer>
+  </body>
+</html>

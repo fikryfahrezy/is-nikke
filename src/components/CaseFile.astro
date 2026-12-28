@@ -1,0 +1,49 @@
+---
+import { counts, type RosterEntry } from '../lib/commander';
+import { ACTS, EVIDENCE, PLACES, TIERS } from '../lib/labels';
+import Portrait from './Portrait.astro';
+
+interface Props { nikke: RosterEntry; heading?: 'h1' | 'h2'; headingId?: string }
+const { nikke, heading: H = 'h1', headingId } = Astro.props;
+const tier = TIERS.find((t) => t.id === nikke.tier);
+const facts = [nikke.squad, nikke.manufacturer, nikke.weapon].filter(Boolean).join(' / ');
+---
+<div class="file-head">
+  <Portrait name={nikke.name} />
+  <div>
+    <H id={headingId}>{nikke.name}</H>
+    <p class="muted">{facts}</p>
+    {tier && <p class="stamp" data-tier={tier.id}><b>{tier.id}</b> {tier.name}</p>}
+    {!nikke.tracked && <p>Not part of the tracker.</p>}
+    {nikke.tracked && !tier && <p>Not reviewed yet.</p>}
+    {nikke.placeholder && <p class="sample">Placeholder data, not a real character</p>}
+  </div>
+</div>
+{tier && nikke.moments.length === 0 && <p>Reviewed. Nothing to report, Commander.</p>}
+{nikke.moments.length > 0 && (
+  <ol class="moments">
+    {nikke.moments.map((m) => (
+      <li>
+        <p class="moment-title">
+          <strong>{ACTS[m.act].label}</strong>
+          <span class="badge" data-type={m.type}>{EVIDENCE[m.type]}</span>
+          {!m.verified && <span class="badge" data-type="unverified">Unverified</span>}
+        </p>
+        <p class="muted">{PLACES[m.where]}, {m.location}</p>
+        {m.spoiler ? (
+          <details class="spoiler">
+            <summary>Spoiler: show what happened</summary>
+            <p>{m.summary}</p>
+          </details>
+        ) : <p>{m.summary}</p>}
+        {m.condition && <p class="muted">Condition: {m.condition}</p>}
+        {!counts(m) && <p class="muted">Does not count toward the tier.</p>}
+        <p class="sources">
+          Source: {m.sources.map((s, i) => (
+            <>{i > 0 && ', '}{s.url ? <a href={s.url} rel="noopener noreferrer" target="_blank">{s.ref}</a> : s.ref}{s.accessed && ` (accessed ${s.accessed})`}</>
+          ))}
+        </p>
+      </li>
+    ))}
+  </ol>
+)}

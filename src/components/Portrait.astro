@@ -1,0 +1,10 @@
+---
+interface Props { name: string }
+const initials = Astro.props.name.split(/\s+/).map((w) => w[0]).slice(0, 2).join('');
+---
+<span class="portrait" aria-hidden="true">
+  <svg viewBox="0 0 100 120" preserveAspectRatio="xMidYMax meet">
+    <path d="M8 120c2-28 16-36 32-39v-9c-9-6-14-16-14-28 0-17 10-28 24-28s24 11 24 28c0 12-5 22-14 28v9c16 3 30 11 32 39z" />
+  </svg>
+  <b>{initials}</b>
+</span>
