@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "romance",
+      "type": "shown",
+      "where": "favorite_item",
+      "location": "Episode 6",
+      "summary": "She confesses and says she wants to spend her life with him.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Centi story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Centi/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "moments": [
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "He kisses her after she says she wants to learn everything about him.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Milk story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Milk/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "romance",
+      "type": "shown",
+      "where": "favorite_item",
+      "location": "Episode 4",
+      "summary": "They spend the day on a date downtown.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Milk story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Milk/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}
