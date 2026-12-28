@@ -1,19 +1,19 @@
 import { expect, test } from 'bun:test';
 import { makeQuiz } from './quiz';
 
-const nicknames = [
-  { call: 'Master', by: ['Ade', 'Neon', 'Soda'] },
-  { call: 'Noob', by: ['Exia'] },
-  { call: 'Honey', by: ['Viper', 'Papillon'] },
+const items = [
+  { prompt: 'Master', by: ['Ade', 'Neon', 'Soda'] },
+  { prompt: 'Noob', by: ['Exia'] },
+  { prompt: 'Honey', by: ['Viper', 'Papillon'] },
 ];
 const everyone = ['Ade', 'Neon', 'Soda', 'Exia', 'Viper', 'Papillon', 'Rapi'];
 
 test('every question has four different options and exactly one right answer', () => {
   for (let i = 0; i < 500; i++) {
-    const quiz = makeQuiz(nicknames, everyone, 3);
-    expect(new Set(quiz.map((q) => q.call)).size).toBe(3);
+    const quiz = makeQuiz(items, everyone, 3);
+    expect(new Set(quiz.map((q) => q.prompt)).size).toBe(3);
     for (const q of quiz) {
-      const by = nicknames.find((n) => n.call === q.call)!.by;
+      const by = items.find((n) => n.prompt === q.prompt)!.by;
       expect(new Set(q.options).size).toBe(4);
       expect(q.options.filter((o) => by.includes(o))).toEqual([q.answer]);
     }
@@ -21,5 +21,5 @@ test('every question has four different options and exactly one right answer', (
 });
 
 test('asks no more questions than requested', () => {
-  expect(makeQuiz(nicknames, everyone, 2)).toHaveLength(2);
+  expect(makeQuiz(items, everyone, 2)).toHaveLength(2);
 });

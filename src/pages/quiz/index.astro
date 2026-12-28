@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import Quiz from '../../components/Quiz.astro';
+import { getNicknames, PLAIN } from '../../lib/nicknames';
+
+const title = 'Who calls you this?';
+const all = await getNicknames();
+const everyone = [...new Set(all.flatMap((n) => n.by.map((b) => b.name)))];
+const items = all
+  .filter((n) => !PLAIN.includes(n.call))
+  .map((n) => ({ prompt: n.call, by: n.by.map((b) => b.name) }));
+---
+<Base title={title} description="Guess which Nikke uses each nickname for the Commander.">
+  <h1>{title}</h1>
+  <Quiz {title} {items} {everyone}
+    list={{ href: '/nicknames/', label: 'All nicknames' }}
+    other={{ href: '/quiz/injuries/', label: 'Next quiz: Who did this to him?' }} />
+</Base>

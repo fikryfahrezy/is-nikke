@@ -1,41 +1,37 @@
 ---
-import Base from '../layouts/Base.astro';
-import { getNicknames, PLAIN } from '../lib/nicknames';
+import type { Item } from '../lib/quiz';
 
-const all = await getNicknames();
-const data = {
-  everyone: [...new Set(all.flatMap((n) => n.by.map((b) => b.name)))],
-  nicknames: all.filter((n) => !PLAIN.includes(n.call)).map((n) => ({ call: n.call, by: n.by.map((b) => b.name) })),
-};
+interface Link { href: string; label: string }
+interface Props { title: string; items: Item[]; everyone: string[]; list: Link; other: Link; long?: boolean }
+const { title, items, everyone, list, other, long = false } = Astro.props;
 ---
-<Base title="Who calls you this?" description="Guess which Nikke uses each nickname for the Commander.">
-  <h1>Who calls you this?</h1>
-  <div class="panel quiz" id="quiz" data-quiz={JSON.stringify(data)}>
-    <noscript><p>The quiz needs JavaScript. You can still see <a href="/nicknames/">all the nicknames</a>.</p></noscript>
-    <div id="play" hidden>
-      <p class="muted" id="progress"></p>
-      <h2 id="call" tabindex="-1"></h2>
-      <div class="options" id="options"></div>
-      <p id="result" role="status"></p>
-      <button type="button" id="next" hidden></button>
-    </div>
-    <div id="end" hidden>
-      <h2 id="score" tabindex="-1"></h2>
-      <div class="end-actions">
-        <button type="button" id="again">Play again</button>
-        <button type="button" id="share">Copy result</button>
-        <a href="/nicknames/">All nicknames</a>
-      </div>
-      <p id="copied" role="status"></p>
-    </div>
+<div class="panel quiz" id="quiz" data-quiz={JSON.stringify({ items, everyone })} data-title={title}>
+  <noscript><p>The quiz needs JavaScript. You can still see <a href={list.href}>{list.label.toLowerCase()}</a>.</p></noscript>
+  <div id="play" hidden>
+    <p class="muted" id="progress"></p>
+    <h2 id="prompt" class:list={{ long }} tabindex="-1"></h2>
+    <div class="options" id="options"></div>
+    <p id="result" role="status"></p>
+    <button type="button" id="next" hidden></button>
   </div>
-</Base>
+  <div id="end" hidden>
+    <h2 id="score" tabindex="-1"></h2>
+    <div class="end-actions">
+      <button type="button" id="again">Play again</button>
+      <button type="button" id="share">Copy result</button>
+      <a href={list.href}>{list.label}</a>
+      <a href={other.href}>{other.label}</a>
+    </div>
+    <p id="copied" role="status"></p>
+  </div>
+</div>
 
 <script>
-  import { makeQuiz, type Nickname, type Question } from '../lib/quiz';
+  import { makeQuiz, type Item, type Question } from '../lib/quiz';
 
   const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
-  const { nicknames, everyone }: { nicknames: Nickname[]; everyone: string[] } = JSON.parse($('quiz').dataset.quiz!);
+  const { quiz: data, title } = $('quiz').dataset;
+  const { items, everyone }: { items: Item[]; everyone: string[] } = JSON.parse(data!);
   let quiz: Question[] = [];
   let at = 0;
   let score = 0;
@@ -43,7 +39,7 @@ const data = {
   function ask(focus = true) {
     const q = quiz[at]!;
     $('progress').textContent = `Question ${at + 1} of ${quiz.length}`;
-    $('call').textContent = q.call;
+    $('prompt').textContent = q.prompt;
     $('result').textContent = '';
     $('next').hidden = true;
     $('options').replaceChildren(
@@ -55,7 +51,7 @@ const data = {
         return b;
       }),
     );
-    if (focus) $('call').focus();
+    if (focus) $('prompt').focus();
   }
 
   function pick(name: string) {
@@ -74,7 +70,7 @@ const data = {
   }
 
   function start(focus = true) {
-    quiz = makeQuiz(nicknames, everyone);
+    quiz = makeQuiz(items, everyone);
     at = score = 0;
     $('copied').textContent = '';
     $('end').hidden = true;
@@ -91,7 +87,7 @@ const data = {
   });
   $('again').addEventListener('click', () => start());
   $('share').addEventListener('click', async () => {
-    const text = `I got ${score}/${quiz.length} on "Who calls you this?" ${location.origin}/quiz/`;
+    const text = `I got ${score}/${quiz.length} on "${title}" ${location.origin}${location.pathname}`;
     try {
       await navigator.clipboard.writeText(text);
       $('copied').textContent = 'Copied.';

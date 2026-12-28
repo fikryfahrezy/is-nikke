@@ -1,21 +1,17 @@
 ---
-import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Culprits from '../components/Culprits.astro';
-import { getRoster } from '../lib/commander';
+import { getInjuries } from '../lib/injuries';
 import { CAUSES, PLACES } from '../lib/labels';
 
-const all = (await getCollection('injuries')).map((i) => i.data).sort((a, b) => a.id.localeCompare(b.id));
-const ids = new Set((await getRoster()).map((n) => n.id));
-for (const by of all.flatMap((i) => i.by)) {
-  if (/^[a-z]/.test(by) && !ids.has(by)) throw new Error(`injuries.json: no character with the id "${by}"`);
-}
+const all = await getInjuries();
 const outCold = all.filter((i) => i.out_cold).length;
 const causes = Object.entries(CAUSES).map(([id, label]) => ({ label, list: all.filter((i) => i.cause === id) }));
 ---
 <Base title="The Commander's injuries" description="Every time the Commander was kidnapped, shot, drugged or knocked out in NIKKE, and who did it.">
   <h1>The Commander's medical record</h1>
   <p class="tally"><b>{all.length}</b> incidents <b>{outCold}</b> times out cold</p>
+  <p><a href="/quiz/injuries/">Take the quiz</a></p>
   {causes.filter((c) => c.list.length > 0).map((c) => (
     <section class="record">
       <h2>{c.label}</h2>

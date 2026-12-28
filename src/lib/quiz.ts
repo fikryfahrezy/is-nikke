@@ -1,5 +1,5 @@
-export interface Nickname { call: string; by: string[] }
-export interface Question { call: string; answer: string; options: string[] }
+export interface Item { prompt: string; by: string[] }
+export interface Question { prompt: string; answer: string; options: string[] }
 
 export function shuffle<T>(list: readonly T[], random = Math.random): T[] {
   const out = [...list];
@@ -10,11 +10,11 @@ export function shuffle<T>(list: readonly T[], random = Math.random): T[] {
   return out;
 }
 
-/** Picks nicknames, each with one right answer and three characters who never use it. */
-export function makeQuiz(nicknames: Nickname[], everyone: string[], count = 10, random = Math.random): Question[] {
-  return shuffle(nicknames, random).slice(0, count).map(({ call, by }) => {
+/** Picks items, each with one right answer and three characters it isn't true of. */
+export function makeQuiz(items: Item[], everyone: string[], count = 10, random = Math.random): Question[] {
+  return shuffle(items, random).slice(0, count).map(({ prompt, by }) => {
     const answer = shuffle(by, random)[0]!;
     const wrong = shuffle(everyone.filter((n) => !by.includes(n)), random).slice(0, 3);
-    return { call, answer, options: shuffle([answer, ...wrong], random) };
+    return { prompt, answer, options: shuffle([answer, ...wrong], random) };
   });
 }

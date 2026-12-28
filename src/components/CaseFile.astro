@@ -1,11 +1,15 @@
 ---
 import type { RosterEntry } from '../lib/commander';
+import { getInjuries } from '../lib/injuries';
 import { ACTS, EVIDENCE, PLACES, TIERS } from '../lib/labels';
+import { label } from '../lib/nicknames';
 import Portrait from './Portrait.astro';
 
 interface Props { nikke: RosterEntry; heading?: 'h1' | 'h2'; headingId?: string }
 const { nikke, heading: H = 'h1', headingId } = Astro.props;
 const tier = TIERS.find((t) => t.id === nikke.tier);
+const calls = nikke.tracked ? (nikke.calls ?? []).map(label).join(', ') : '';
+const injuries = nikke.tracked ? (await getInjuries()).filter((i) => i.by.includes(nikke.id)) : [];
 const facts = [nikke.squad, nikke.manufacturer, nikke.weapon].filter(Boolean).join(' / ');
 ---
 <div class="file-head">
@@ -13,13 +17,14 @@ const facts = [nikke.squad, nikke.manufacturer, nikke.weapon].filter(Boolean).jo
   <div>
     <H id={headingId}>{nikke.name}</H>
     <p class="muted">{facts}</p>
+    {calls && <p>Calls him: <strong>{calls}</strong></p>}
     {tier && <p class="stamp" data-tier={tier.id}><b>{tier.id}</b> {tier.name}</p>}
     {!nikke.tracked && <p>Not part of the tracker.</p>}
     {nikke.tracked && !tier && <p>Not reviewed yet.</p>}
     {nikke.placeholder && <p class="sample">Placeholder data, not a real character</p>}
   </div>
 </div>
-{tier && nikke.moments.length === 0 && <p>Nothing happened.</p>}
+{tier && nikke.moments.length === 0 && <p>Nothing romantic happened.</p>}
 {nikke.moments.length > 0 && (
   <ol class="moments">
     {nikke.moments.map((m) => (
@@ -44,5 +49,20 @@ const facts = [nikke.squad, nikke.manufacturer, nikke.weapon].filter(Boolean).jo
       </li>
     ))}
   </ol>
+)}
+{injuries.length > 0 && (
+  <section class="harm">
+    <h3>Injuries she caused</h3>
+    <ul>
+      {injuries.map((i) => (
+        <li>
+          {i.spoiler ? (
+            <details class="spoiler"><summary>Show spoiler</summary><p>{i.summary}</p></details>
+          ) : <p>{i.summary}</p>}
+          <p class="muted">{PLACES[i.where]}: <a href={i.source.url} rel="noopener noreferrer" target="_blank">{i.location}</a></p>
+        </li>
+      ))}
+    </ul>
+  </section>
 )}
 {nikke.tracked && <p><a href={`/request/?character=${encodeURIComponent(nikke.name)}`}>Suggest a correction</a></p>}

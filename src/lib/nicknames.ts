@@ -3,7 +3,7 @@ import { getRoster } from './commander';
 /** The two plain answers. They go last on the page and are left out of the quiz. */
 export const PLAIN = ['His name', 'Commander'];
 
-const label = (call: string) =>
+export const label = (call: string) =>
   call.replace(/^\[name\]-(.+)/, 'His name + "$1"').replace('[name]', 'His name');
 
 /** Every nickname with the characters who use it. */
