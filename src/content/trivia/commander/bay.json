@@ -1,0 +1,38 @@
+{
+  "moments": [
+    {
+      "act": "romance",
+      "type": "shown",
+      "where": "favorite_item",
+      "location": "Episode 5",
+      "summary": "She asks him to keep looking at her forever and confesses.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Bay story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Bay/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She wraps her arms around him, still trembling after her show.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Bay story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Bay/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

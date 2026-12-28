@@ -1,0 +1,38 @@
+{
+  "moments": [
+    {
+      "act": "slept_together",
+      "type": "implied",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She kisses him, and their \"long and steamy night\" begins in the middle of the day.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Velvet story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Velvet/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She kisses him on the lips when he says he wants to cherish her.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Velvet story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Velvet/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "romance",
+      "type": "stated",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She leaks a dating rumor about them herself, and he agrees to date her.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Volume story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Volume/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}
