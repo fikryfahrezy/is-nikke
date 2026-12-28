@@ -1,0 +1,38 @@
+{
+  "moments": [
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "favorite_item",
+      "location": "Episode 4",
+      "summary": "They kiss while watching a movie on their first date.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Moran story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Moran/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "romance",
+      "type": "stated",
+      "where": "favorite_item",
+      "location": "Episode 5",
+      "summary": "He calls her his girlfriend, and they plan another date.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Moran story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Moran/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

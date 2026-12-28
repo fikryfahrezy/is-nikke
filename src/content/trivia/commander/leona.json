@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "slept_together",
+      "type": "implied",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She suggests they follow their instincts, and they spend a \"long and sleepless night\" together.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Leona story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Leona/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}
