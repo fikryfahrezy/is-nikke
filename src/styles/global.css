@@ -110,3 +110,17 @@ h1 + .filters { margin-top: 1rem; }
 .names p { margin: .35rem 0 0; }
 .names .wide { grid-column: 1 / -1; }
 @media (max-width: 700px) { .names { grid-template-columns: 1fr 1fr; } .names h2 { font-size: 1.25rem; } }
+
+.quiz { max-width: 640px; margin-top: 1rem; padding: 1.75rem; }
+.quiz h2 { font-size: clamp(1.8rem, 6vw, 2.6rem); margin: .25rem 0 1.25rem; overflow-wrap: anywhere; }
+.quiz h2:focus { outline: none; }
+.options { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+.options button { min-height: 56px; font-weight: 600; }
+.options button:disabled { color: var(--muted); cursor: default; background: #fff; }
+.options [data-mark='right']:disabled { background: #1c6146; border-color: #1c6146; color: #fff; }
+.options [data-mark='wrong']:disabled { background: #fbe3e1; border-color: #922b2b; color: #922b2b; }
+.quiz #result { min-height: 1.55em; font-weight: 600; margin: 1rem 0; }
+#next, #again { background: var(--ink); color: #fff; padding-inline: 1.5rem; }
+#next:hover, #again:hover { background: #3a444e; }
+.end-actions { display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: center; }
+@media (max-width: 700px) { .top nav { gap: 0 .6rem; } .top nav a { font-size: .9rem; } }

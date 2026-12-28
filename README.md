@@ -10,7 +10,7 @@ Unofficial NIKKE trivia site built with Astro.
 
 1. Add `src/content/nikkes/<id>.json`. `tracked` defaults to `false`; set it to `true` only for characters who clearly look and act like adults.
 2. For tracked characters, add `src/content/trivia/commander/<id>.json` with a `moments` list. An empty list means "reviewed, nothing happened".
-3. Optional: `calls` lists what she calls the Commander, for the Nicknames page. Use `[name]` for the player's own name.
+3. Optional: `calls` lists what she calls the Commander, for the Nicknames page and the quiz. Use `[name]` for the player's own name.
 
 The tier is calculated from the highest `verified` moment, ignoring any `fan_theory`. The build fails if a moment has no source, or if an untracked character has a trivia file. Keep summaries short and non-explicit.
 

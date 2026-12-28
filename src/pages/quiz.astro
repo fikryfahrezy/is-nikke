@@ -1,0 +1,103 @@
+---
+import Base from '../layouts/Base.astro';
+import { getNicknames, PLAIN } from '../lib/nicknames';
+
+const all = await getNicknames();
+const data = {
+  everyone: [...new Set(all.flatMap((n) => n.by.map((b) => b.name)))],
+  nicknames: all.filter((n) => !PLAIN.includes(n.call)).map((n) => ({ call: n.call, by: n.by.map((b) => b.name) })),
+};
+---
+<Base title="Who calls you this?" description="Guess which Nikke uses each nickname for the Commander.">
+  <h1>Who calls you this?</h1>
+  <div class="panel quiz" id="quiz" data-quiz={JSON.stringify(data)}>
+    <noscript><p>The quiz needs JavaScript. You can still see <a href="/nicknames/">all the nicknames</a>.</p></noscript>
+    <div id="play" hidden>
+      <p class="muted" id="progress"></p>
+      <h2 id="call" tabindex="-1"></h2>
+      <div class="options" id="options"></div>
+      <p id="result" role="status"></p>
+      <button type="button" id="next" hidden></button>
+    </div>
+    <div id="end" hidden>
+      <h2 id="score" tabindex="-1"></h2>
+      <div class="end-actions">
+        <button type="button" id="again">Play again</button>
+        <button type="button" id="share">Copy result</button>
+        <a href="/nicknames/">All nicknames</a>
+      </div>
+      <p id="copied" role="status"></p>
+    </div>
+  </div>
+</Base>
+
+<script>
+  import { makeQuiz, type Nickname, type Question } from '../lib/quiz';
+
+  const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
+  const { nicknames, everyone }: { nicknames: Nickname[]; everyone: string[] } = JSON.parse($('quiz').dataset.quiz!);
+  let quiz: Question[] = [];
+  let at = 0;
+  let score = 0;
+
+  function ask(focus = true) {
+    const q = quiz[at]!;
+    $('progress').textContent = `Question ${at + 1} of ${quiz.length}`;
+    $('call').textContent = q.call;
+    $('result').textContent = '';
+    $('next').hidden = true;
+    $('options').replaceChildren(
+      ...q.options.map((name) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = name;
+        b.addEventListener('click', () => pick(name));
+        return b;
+      }),
+    );
+    if (focus) $('call').focus();
+  }
+
+  function pick(name: string) {
+    const q = quiz[at]!;
+    const right = name === q.answer;
+    if (right) score++;
+    for (const b of $('options').querySelectorAll('button')) {
+      b.disabled = true;
+      if (b.textContent === q.answer) b.dataset.mark = 'right';
+      else if (b.textContent === name) b.dataset.mark = 'wrong';
+    }
+    $('result').textContent = right ? 'Correct!' : `No, it's ${q.answer}.`;
+    $('next').textContent = at + 1 < quiz.length ? 'Next' : 'See score';
+    $('next').hidden = false;
+    $('next').focus();
+  }
+
+  function start(focus = true) {
+    quiz = makeQuiz(nicknames, everyone);
+    at = score = 0;
+    $('copied').textContent = '';
+    $('end').hidden = true;
+    $('play').hidden = false;
+    ask(focus);
+  }
+
+  $('next').addEventListener('click', () => {
+    if (++at < quiz.length) return ask();
+    $('play').hidden = true;
+    $('end').hidden = false;
+    $('score').textContent = `You got ${score} out of ${quiz.length}`;
+    $('score').focus();
+  });
+  $('again').addEventListener('click', () => start());
+  $('share').addEventListener('click', async () => {
+    const text = `I got ${score}/${quiz.length} on "Who calls you this?" ${location.origin}/quiz/`;
+    try {
+      await navigator.clipboard.writeText(text);
+      $('copied').textContent = 'Copied.';
+    } catch {
+      $('copied').textContent = text;
+    }
+  });
+  start(false);
+</script>

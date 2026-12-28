@@ -7,7 +7,7 @@
     "dev": "astro dev",
     "build": "astro check && astro build",
     "preview": "astro preview",
-    "test": "bun test worker"
+    "test": "bun test worker src"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",
