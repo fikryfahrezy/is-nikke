@@ -1,21 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
 import { getRoster } from '../lib/commander';
-const filed = (await getRoster()).filter((n) => n.tier || n.pending).length;
+const count = (await getRoster()).filter((n) => n.tier).length;
 ---
-<Base title="Case files">
-  <h1>Case files</h1>
-  <p class="lead">NIKKE trivia nobody asked for, with sources.</p>
+<Base title="NIKKE trivia">
+  <h1>NIKKE trivia</h1>
   <div class="hub">
     <a class="panel case" href="/commander/">
       <h2>Commander relations</h2>
-      <p>What has the Commander actually done with each Nikke? Ranked from slept together to strictly business.</p>
-      <p class="muted">{filed} {filed === 1 ? 'file' : 'files'} open</p>
+      <p>What the Commander has done with each Nikke.</p>
+      <p class="muted">{count} characters</p>
     </a>
-    <div class="panel case soon">
-      <h2>Next case</h2>
-      <p>More trivia is on the way.</p>
-      <p class="muted">Coming soon</p>
-    </div>
   </div>
 </Base>

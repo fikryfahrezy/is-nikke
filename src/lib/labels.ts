@@ -1,10 +1,10 @@
 export const TIERS = [
-  { id: 'S', name: 'Slept together', note: 'Shown, stated or strongly implied' },
-  { id: 'A', name: 'Kissed', note: 'On screen or stated' },
-  { id: 'B', name: 'Confessed / dating', note: 'Clear romantic feelings' },
-  { id: 'C', name: 'Close contact', note: 'Hugs, hand-holding, lap pillows' },
-  { id: 'D', name: 'Just flirting', note: 'Teasing and innuendo only' },
-  { id: 'E', name: 'Strictly business', note: 'Nothing verified happened' },
+  { id: 'S', name: 'Slept together' },
+  { id: 'A', name: 'Kissed' },
+  { id: 'B', name: 'Confessed / dating' },
+  { id: 'C', name: 'Close contact' },
+  { id: 'D', name: 'Just flirting' },
+  { id: 'E', name: 'Strictly business' },
 ] as const;
 
 export type TierId = (typeof TIERS)[number]['id'];

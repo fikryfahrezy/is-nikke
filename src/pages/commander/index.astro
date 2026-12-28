@@ -2,27 +2,22 @@
 import Base from '../../layouts/Base.astro';
 import CaseFile from '../../components/CaseFile.astro';
 import Portrait from '../../components/Portrait.astro';
-import { awaiting, counts, getRoster } from '../../lib/commander';
+import { deciding, getRoster } from '../../lib/commander';
 import { ACTS, EVIDENCE, PLACES, TIERS } from '../../lib/labels';
 
 const roster = await getRoster();
-const ranked = roster.filter((n) => n.tier || n.pending);
-const others = roster.filter((n) => !n.tier && !n.pending);
-const rows = [
-  ...TIERS.map((t) => ({ ...t, letter: t.id as string, members: ranked.filter((n) => n.tier === t.id) })),
-  { id: 'pending', letter: '?', name: 'Under review', note: 'Leads not checked in the game yet', members: ranked.filter((n) => n.pending) },
-];
-// Filters look only at the moments that put a Nikke in her row.
-const deciding = (n: (typeof ranked)[number]) =>
-  n.moments.filter((m) => (n.pending ? awaiting(m) : counts(m) && ACTS[m.act].tier === n.tier));
+const ranked = roster.filter((n) => n.tier);
+const others = roster.filter((n) => !n.tier);
+// Filters look only at the moments that put a Nikke in her tier.
+const inTier = (n: (typeof ranked)[number]) =>
+  deciding(n.moments).filter((m) => ACTS[m.act].tier === n.tier);
 const evidence = Object.entries(EVIDENCE).filter(([k]) => k !== 'fan_theory');
 ---
-<Base title="Commander relations" description="A sourced tier list of the Commander's canon relationships in NIKKE.">
+<Base title="Commander relations" description="Tier list of what the Commander has done with each Nikke.">
   <h1>Commander relations</h1>
-  <p class="lead">Ranked by the furthest thing that verifiably happened. Pick a card to see the evidence.</p>
 
   <form class="filters panel" id="filters" role="search">
-    <label>Name <input type="search" name="q" placeholder="Search Nikke name" autocomplete="off" /></label>
+    <label>Name <input type="search" name="q" autocomplete="off" /></label>
     <label>Evidence
       <select name="type"><option value="">All</option>{evidence.map(([k, v]) => <option value={k}>{v}</option>)}</select>
     </label>
@@ -33,25 +28,26 @@ const evidence = Object.entries(EVIDENCE).filter(([k]) => k !== 'fan_theory');
   </form>
   <p id="status" class="muted" role="status"></p>
 
-  {rows.map(({ members, ...t }) => {
+  {TIERS.map((t) => {
+    const members = ranked.filter((n) => n.tier === t.id);
     return (
       <section class="tier" data-tier={t.id} aria-labelledby={`tier-${t.id}`}>
         <div class="tier-label">
-          <span class="letter" aria-hidden="true">{t.letter}</span>
-          <div><h2 id={`tier-${t.id}`}>{t.name}</h2><p>{t.note}</p></div>
+          <span class="letter" aria-hidden="true">{t.id}</span>
+          <h2 id={`tier-${t.id}`}>{t.name}</h2>
         </div>
         <ul class="cards">
           {members.map((n) => (
             <li
               data-name={n.name.toLowerCase()}
-              data-moments={JSON.stringify(deciding(n).map((m) => [m.type, m.where]))}
+              data-moments={JSON.stringify(inTier(n).map((m) => [m.type, m.where]))}
             >
               <a class="card" href={`/commander/${n.id}/`} data-open={`file-${n.id}`}>
-                <Portrait name={n.name} /><span class="card-name">{n.name}</span>
+                <Portrait name={n.name} /><span class="card-name">{n.name}{n.unverified && <small>Unverified</small>}</span>
               </a>
             </li>
           ))}
-          <li class="empty" hidden={members.length > 0}>No files here</li>
+          <li class="empty" hidden={members.length > 0}>None</li>
         </ul>
       </section>
     );
@@ -69,7 +65,7 @@ const evidence = Object.entries(EVIDENCE).filter(([k]) => k !== 'fan_theory');
       <div class="file">
         <form method="dialog"><button class="close" aria-label="Close">Close</button></form>
         <CaseFile nikke={n} heading="h2" headingId={`title-${n.id}`} />
-        <p><a href={`/commander/${n.id}/`}>Open full page</a></p>
+        <p><a href={`/commander/${n.id}/`}>Full page</a></p>
       </div>
     </dialog>
   ))}
@@ -113,7 +109,7 @@ const evidence = Object.entries(EVIDENCE).filter(([k]) => k !== 'fan_theory');
       tier.querySelector<HTMLElement>('.empty')!.hidden = here > 0;
       shown += here;
     });
-    status.textContent = `${shown} ${shown === 1 ? 'file' : 'files'} shown`;
+    status.textContent = `${shown} shown`;
   }
   form.addEventListener('input', apply);
   form.addEventListener('submit', (e) => e.preventDefault());

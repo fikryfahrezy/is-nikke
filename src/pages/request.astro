@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import { ISSUES_URL } from '../lib/site';
+---
+<Base title="Request" description="Suggest a character, add a scene or correct an entry.">
+  <h1>Request</h1>
+  <p>Or <a href={ISSUES_URL}>open an issue on GitHub</a>.</p>
+  <form id="request" class="panel request">
+    <label>Type
+      <select name="kind" required>
+        <option value="character">Add a character</option>
+        <option value="scene">Add a scene</option>
+        <option value="correction">Correct an entry</option>
+      </select>
+    </label>
+    <label>Character <input name="character" required maxlength="60" autocomplete="off" /></label>
+    <label>Details
+      <textarea name="details" required minlength="10" maxlength="1000" rows="6"></textarea>
+    </label>
+    <label class="trap" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off" /></label>
+    <button type="submit">Send</button>
+    <p id="result" role="status"></p>
+    <noscript><p>This form needs JavaScript.</p></noscript>
+  </form>
+</Base>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('#request')!;
+  const result = document.querySelector<HTMLElement>('#result')!;
+  const button = form.querySelector('button')!;
+  const params = new URLSearchParams(location.search);
+  const character = params.get('character');
+  if (character) {
+    (form.elements.namedItem('character') as HTMLInputElement).value = character.slice(0, 60);
+    (form.elements.namedItem('kind') as HTMLSelectElement).value = 'correction';
+  }
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    button.disabled = true;
+    result.textContent = 'Sending...';
+    try {
+      const res = await fetch('/api/request', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+      });
+      const { message } = (await res.json()) as { message: string };
+      result.textContent = message;
+      if (res.ok) form.reset();
+    } catch {
+      result.textContent = 'The request could not be sent. Check your connection and try again.';
+    } finally {
+      button.disabled = false;
+    }
+  });
+</script>

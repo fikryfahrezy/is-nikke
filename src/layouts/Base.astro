@@ -4,15 +4,16 @@ import '@fontsource/oswald/700.css';
 import '@fontsource/inter/400.css';
 import '@fontsource/inter/600.css';
 import '../styles/global.css';
+import { ISSUES_URL } from '../lib/site';
 
 interface Props { title: string; description?: string }
-const { title, description = 'Unofficial NIKKE trivia, filed with receipts.' } = Astro.props;
+const { title, description = 'Unofficial NIKKE trivia.' } = Astro.props;
 const path = Astro.url.pathname;
 const url = new URL(path, Astro.site);
 const image = new URL('/og.png', Astro.site);
 const nav = [
-  { href: '/', label: 'Case files', on: path === '/' },
-  { href: '/commander/', label: 'Commander relations', on: path.startsWith('/commander') },
+  { href: '/commander/', label: 'Commander', on: path.startsWith('/commander') },
+  { href: '/request/', label: 'Request', on: path.startsWith('/request') },
   { href: '/about/', label: 'About', on: path.startsWith('/about') },
 ];
 ---
@@ -33,7 +34,7 @@ const nav = [
     <meta property="og:image" content={image} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Is Nikke? Trivia with receipts" />
+    <meta property="og:image:alt" content="Is Nikke?" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   </head>
@@ -47,9 +48,7 @@ const nav = [
     </header>
     <main id="main"><slot /></main>
     <footer>
-      <p>Mature themes and story spoilers.</p>
-      <p>GODDESS OF VICTORY: NIKKE is owned by SHIFT UP.</p>
-      <p>Unofficial fan site, not affiliated with Shift Up or Level Infinite.</p>
+      <p>Contains spoilers. Unofficial fan site. GODDESS OF VICTORY: NIKKE © SHIFT UP. <a href={ISSUES_URL}>GitHub issues</a></p>
     </footer>
   </body>
 </html>

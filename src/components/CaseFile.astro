@@ -1,5 +1,5 @@
 ---
-import { counts, type RosterEntry } from '../lib/commander';
+import type { RosterEntry } from '../lib/commander';
 import { ACTS, EVIDENCE, PLACES, TIERS } from '../lib/labels';
 import Portrait from './Portrait.astro';
 
@@ -15,13 +15,11 @@ const facts = [nikke.squad, nikke.manufacturer, nikke.weapon].filter(Boolean).jo
     <p class="muted">{facts}</p>
     {tier && <p class="stamp" data-tier={tier.id}><b>{tier.id}</b> {tier.name}</p>}
     {!nikke.tracked && <p>Not part of the tracker.</p>}
-    {nikke.pending && <p class="stamp" data-tier="pending">Under review</p>}
-    {nikke.tracked && !tier && !nikke.pending && <p>Not reviewed yet.</p>}
+    {nikke.tracked && !tier && <p>Not reviewed yet.</p>}
     {nikke.placeholder && <p class="sample">Placeholder data, not a real character</p>}
   </div>
 </div>
-{tier && nikke.moments.length === 0 && <p>Reviewed. Nothing to report, Commander.</p>}
-{nikke.pending && <p>These leads come from fan sources and have not been checked in the game yet.</p>}
+{tier && nikke.moments.length === 0 && <p>Nothing happened.</p>}
 {nikke.moments.length > 0 && (
   <ol class="moments">
     {nikke.moments.map((m) => (
@@ -34,12 +32,11 @@ const facts = [nikke.squad, nikke.manufacturer, nikke.weapon].filter(Boolean).jo
         <p class="muted">{PLACES[m.where]}, {m.location}</p>
         {m.spoiler ? (
           <details class="spoiler">
-            <summary>Spoiler: show what happened</summary>
+            <summary>Show spoiler</summary>
             <p>{m.summary}</p>
           </details>
         ) : <p>{m.summary}</p>}
         {m.condition && <p class="muted">Condition: {m.condition}</p>}
-        {!counts(m) && <p class="muted">Does not count toward the tier.</p>}
         <p class="sources">
           Source: {m.sources.map((s, i) => (
             <>{i > 0 && ', '}{s.url ? <a href={s.url} rel="noopener noreferrer" target="_blank">{s.ref}</a> : s.ref}{s.accessed && ` (accessed ${s.accessed})`}</>
@@ -49,3 +46,4 @@ const facts = [nikke.squad, nikke.manufacturer, nikke.weapon].filter(Boolean).jo
     ))}
   </ol>
 )}
+{nikke.tracked && <p><a href={`/request/?character=${encodeURIComponent(nikke.name)}`}>Suggest a correction</a></p>}

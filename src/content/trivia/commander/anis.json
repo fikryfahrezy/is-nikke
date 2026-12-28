@@ -4,8 +4,8 @@
       "act": "romance",
       "type": "implied",
       "where": "bond_story",
-      "location": "Anis: Sparkling Summer, ending (episode to confirm)",
-      "summary": "He asks about a sentence she left unfinished, and she whispers a secret in reply. The sources do not say what it was.",
+      "location": "Anis: Sparkling Summer, ending",
+      "summary": "He asks about a sentence she left unfinished. She whispers a secret.",
       "spoiler": true,
       "verified": false,
       "sources": [
@@ -27,8 +27,8 @@
       "act": "close_contact",
       "type": "shown",
       "where": "bond_story",
-      "location": "Anis: Sparkling Summer, cave scenes (episode to confirm)",
-      "summary": "Stuck in a cave together, they hold hands and a frightened Anis clings to him.",
+      "location": "Anis: Sparkling Summer, cave scenes",
+      "summary": "Stuck in a cave, they hold hands and Anis clings to him.",
       "spoiler": true,
       "verified": false,
       "sources": [

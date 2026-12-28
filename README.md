@@ -11,9 +11,9 @@ Unofficial NIKKE trivia site built with Astro.
 1. Add `src/content/nikkes/<id>.json`. `tracked` defaults to `false`; set it to `true` only for characters who clearly look and act like adults.
 2. For tracked characters, add `src/content/trivia/commander/<id>.json` with a `moments` list. An empty list means "reviewed, nothing happened".
 
-The tier is calculated from the highest `verified` moment that is not a `fan_theory`. The build fails if a moment has no source, or if an untracked character has a trivia file. Keep summaries short and non-explicit.
+The tier is calculated from the highest `verified` moment, ignoring any `fan_theory`. The build fails if a moment has no source, or if an untracked character has a trivia file. Keep summaries short and non-explicit.
 
-Characters whose only leads are unverified show as "Under review". Check the scene in the game, correct the entry, then set `verified` to `true`.
+Characters with only unverified moments get a provisional tier marked "Unverified". Check the scene in the game, correct the entry, then set `verified` to `true`.
 
 If the site address changes, update `astro.config.mjs` and `public/robots.txt`.
 
@@ -24,3 +24,12 @@ If the site address changes, update `astro.config.mjs` and `public/robots.txt`.
 - Build command: `bun run build`
 - Deploy command: `npx wrangler deploy`
 - Variables: `BUN_VERSION` (match `bun --version`) and `NODE_VERSION` (22.23.4 or newer, Astro runs on Node)
+
+## Request form
+
+`worker/index.ts` receives the form at `/api/request` and opens a GitHub issue. It needs two Worker **secrets**, set in the Cloudflare dashboard, never in this repo:
+
+- `GITHUB_TOKEN`: fine-grained token for this repo only, with Issues set to "Read and write"
+- `GITHUB_REPO`: `owner/name`
+
+Run `bun run test` to test it. Treat issue text as untrusted input from strangers.
