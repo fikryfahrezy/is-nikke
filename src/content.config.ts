@@ -1,7 +1,7 @@
 import { defineCollection } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
-import { ACTS, EVIDENCE, PLACES } from './lib/labels';
+import { ACTS, CAUSES, EVIDENCE, PLACES } from './lib/labels';
 
 const keys = <T extends Record<string, unknown>>(o: T) =>
   Object.keys(o) as [keyof T & string, ...(keyof T & string)[]];
@@ -49,4 +49,21 @@ const commander = defineCollection({
   }),
 });
 
-export const collections = { nikkes, commander };
+const injuries = defineCollection({
+  loader: file('./src/content/trivia/injuries.json'),
+  schema: z.strictObject({
+    id: z.string(),
+    cause: z.enum(keys(CAUSES)),
+    // Character ids, or plain text such as "Himself".
+    by: z.array(z.string().min(1)).min(1),
+    summary: z.string().min(1).max(160),
+    where: z.enum(keys(PLACES)),
+    location: z.string().min(1),
+    out_cold: z.boolean(),
+    spoiler: z.boolean(),
+    verified: z.boolean().default(false),
+    source,
+  }),
+});
+
+export const collections = { nikkes, commander, injuries };

@@ -17,6 +17,15 @@ export const ACTS = {
   flirting: { label: 'Flirting', tier: 'D' },
 } as const satisfies Record<string, { label: string; tier: TierId }>;
 
+export const CAUSES = {
+  hostage: 'Taken hostage',
+  shot: 'Shot',
+  drugged: 'Drugged or poisoned',
+  hurt: 'Beaten up',
+  collapsed: 'Collapsed',
+  own_fault: 'His own fault',
+} as const;
+
 export const EVIDENCE = {
   shown: 'Shown',
   stated: 'Stated',

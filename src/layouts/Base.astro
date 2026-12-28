@@ -14,9 +14,9 @@ const image = new URL('/og.png', Astro.site);
 const nav = [
   { href: '/commander/', label: 'Commander', on: path.startsWith('/commander') },
   { href: '/nicknames/', label: 'Nicknames', on: path.startsWith('/nicknames') },
+  { href: '/injuries/', label: 'Injuries', on: path.startsWith('/injuries') },
   { href: '/quiz/', label: 'Quiz', on: path.startsWith('/quiz') },
   { href: '/request/', label: 'Request', on: path.startsWith('/request') },
-  { href: '/about/', label: 'About', on: path.startsWith('/about') },
 ];
 ---
 <!doctype html>
@@ -50,7 +50,7 @@ const nav = [
     </header>
     <main id="main"><slot /></main>
     <footer>
-      <p>Contains spoilers. Unofficial fan site. GODDESS OF VICTORY: NIKKE © SHIFT UP. <a href={ISSUES_URL}>GitHub issues</a></p>
+      <p>Contains spoilers. Unofficial fan site. GODDESS OF VICTORY: NIKKE © SHIFT UP. <a href="/about/">About</a> <a href={ISSUES_URL}>GitHub issues</a></p>
     </footer>
   </body>
 </html>

@@ -1,0 +1,38 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Culprits from '../components/Culprits.astro';
+import { getRoster } from '../lib/commander';
+import { CAUSES, PLACES } from '../lib/labels';
+
+const all = (await getCollection('injuries')).map((i) => i.data).sort((a, b) => a.id.localeCompare(b.id));
+const ids = new Set((await getRoster()).map((n) => n.id));
+for (const by of all.flatMap((i) => i.by)) {
+  if (/^[a-z]/.test(by) && !ids.has(by)) throw new Error(`injuries.json: no character with the id "${by}"`);
+}
+const outCold = all.filter((i) => i.out_cold).length;
+const causes = Object.entries(CAUSES).map(([id, label]) => ({ label, list: all.filter((i) => i.cause === id) }));
+---
+<Base title="The Commander's injuries" description="Every time the Commander was kidnapped, shot, drugged or knocked out in NIKKE, and who did it.">
+  <h1>The Commander's medical record</h1>
+  <p class="tally"><b>{all.length}</b> incidents <b>{outCold}</b> times out cold</p>
+  {causes.filter((c) => c.list.length > 0).map((c) => (
+    <section class="record">
+      <h2>{c.label}</h2>
+      <ul>
+        {c.list.map((i) => (
+          <li>
+            <p class="moment-title">
+              <strong>{i.spoiler ? 'Classified' : <Culprits by={i.by} />}</strong>
+              {i.out_cold && <span class="badge">Out cold</span>}
+            </p>
+            {i.spoiler ? (
+              <details class="spoiler"><summary>Show spoiler</summary><p><strong><Culprits by={i.by} /></strong></p><p>{i.summary}</p></details>
+            ) : <p>{i.summary}</p>}
+            <p class="muted">{PLACES[i.where]}: <a href={i.source.url} rel="noopener noreferrer" target="_blank">{i.location}</a></p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>

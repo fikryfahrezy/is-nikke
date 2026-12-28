@@ -1,0 +1,8 @@
+---
+import { getRoster } from '../lib/commander';
+
+/** Character ids become links; anything else is shown as written. */
+interface Props { by: string[] }
+const names = new Map((await getRoster()).map((n) => [n.id, n.name]));
+---
+{Astro.props.by.map((b, i) => <>{i > 0 && ', '}{names.has(b) ? <a href={`/commander/${b}/`}>{names.get(b)}</a> : b}</>)}

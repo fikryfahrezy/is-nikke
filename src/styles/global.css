@@ -123,4 +123,12 @@ h1 + .filters { margin-top: 1rem; }
 #next, #again { background: var(--ink); color: #fff; padding-inline: 1.5rem; }
 #next:hover, #again:hover { background: #3a444e; }
 .end-actions { display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: center; }
-@media (max-width: 700px) { .top nav { gap: 0 .6rem; } .top nav a { font-size: .9rem; } }
+@media (max-width: 700px) { .top nav { gap: 0 .55rem; } .top nav a { font-size: .85rem; } }
+
+.tally { font: 500 1.1rem var(--head); }
+.tally b { font-size: 2rem; }
+.tally b:last-child { margin-left: 1.25rem; }
+.record { margin-top: 1.75rem; }
+.record ul { list-style: none; margin: .6rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: .75rem; }
+.record li { background: var(--panel); border-left: 4px solid var(--accent); padding: .9rem 1.1rem; }
+footer a + a { margin-left: .75rem; }

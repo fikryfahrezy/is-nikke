@@ -1,7 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
 import { getRoster } from '../lib/commander';
 const roster = (await getRoster()).filter((n) => n.tier);
+const injuries = await getCollection('injuries');
 const named = roster.filter((n) => n.calls);
 ---
 <Base title="NIKKE trivia">
@@ -16,6 +18,11 @@ const named = roster.filter((n) => n.calls);
       <h2>Nicknames</h2>
       <p>What each Nikke calls the Commander.</p>
       <p class="muted">{named.length} characters</p>
+    </a>
+    <a class="panel case" href="/injuries/">
+      <h2>Injuries</h2>
+      <p>What the Commander has survived, and who did it.</p>
+      <p class="muted">{injuries.length} incidents</p>
     </a>
     <a class="panel case" href="/quiz/">
       <h2>Who calls you this?</h2>

@@ -12,6 +12,8 @@ Unofficial NIKKE trivia site built with Astro.
 2. For tracked characters, add `src/content/trivia/commander/<id>.json` with a `moments` list. An empty list means "reviewed, nothing happened".
 3. Optional: `calls` lists what she calls the Commander, for the Nicknames page and the quiz. Use `[name]` for the player's own name.
 
+The Commander's injuries are in `src/content/trivia/injuries.json`. `by` takes character ids or plain text.
+
 The tier is calculated from the highest `verified` moment, ignoring any `fan_theory`. The build fails if a moment has no source, or if an untracked character has a trivia file. Keep summaries short and non-explicit.
 
 Characters with only unverified moments get a provisional tier. Check the scene in the game, correct the entry, then set `verified` to `true`.

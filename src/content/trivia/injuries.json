@@ -1,0 +1,535 @@
+[
+  {
+    "id": "01",
+    "cause": "hostage",
+    "by": [
+      "isabel"
+    ],
+    "summary": "Handcuffed him and drugged him when he turned her down. He was out for three days.",
+    "where": "bond_story",
+    "location": "Isabel, Episode 5",
+    "out_cold": true,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Isabel story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Isabel/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "02",
+    "cause": "hostage",
+    "by": [
+      "scarlet"
+    ],
+    "summary": "Held a sword to his neck to get out of the Ark, then apologized.",
+    "where": "bond_story",
+    "location": "Scarlet, Episode 1",
+    "out_cold": false,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Scarlet story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Scarlet/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "03",
+    "cause": "hostage",
+    "by": [
+      "nihilister"
+    ],
+    "summary": "Wrapped him in her tail and choked him for answers.",
+    "where": "bond_story",
+    "location": "Nihilister, Episode 3",
+    "out_cold": false,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Nihilister story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Nihilister/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "04",
+    "cause": "hostage",
+    "by": [
+      "crow",
+      "viper"
+    ],
+    "summary": "Kidnapped him and tied him to a chair for a talk.",
+    "where": "main_story",
+    "location": "Chapter 23",
+    "out_cold": true,
+    "spoiler": true,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Crow story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Crow/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "05",
+    "cause": "hostage",
+    "by": [
+      "Leviathan"
+    ],
+    "summary": "Kidnapped him for questioning.",
+    "where": "main_story",
+    "location": "Chapter 33",
+    "out_cold": false,
+    "spoiler": true,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Grave story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Grave/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "06",
+    "cause": "shot",
+    "by": [
+      "dorothy"
+    ],
+    "summary": "Shot him, then shot him again in the legs.",
+    "where": "main_story",
+    "location": "Chapter 26",
+    "out_cold": false,
+    "spoiler": true,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Red Hood story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Red_Hood/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "07",
+    "cause": "shot",
+    "by": [
+      "Unknown"
+    ],
+    "summary": "Found unconscious with two bullet wounds in his stomach after Exotic betrayed his squad.",
+    "where": "main_story",
+    "location": "Chapter 17",
+    "out_cold": true,
+    "spoiler": true,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Rapunzel story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rapunzel/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "08",
+    "cause": "shot",
+    "by": [
+      "Gangsters"
+    ],
+    "summary": "Shot in the shoulder and thigh minutes after Rosanna promised to protect him.",
+    "where": "bond_story",
+    "location": "Rosanna, Episodes 4 and 5",
+    "out_cold": true,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Rosanna story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rosanna/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "09",
+    "cause": "shot",
+    "by": [
+      "Unknown"
+    ],
+    "summary": "Hit by a stray bullet. Isabel took him in while he slept for two days.",
+    "where": "bond_story",
+    "location": "Isabel, Episode 1",
+    "out_cold": true,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Isabel story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Isabel/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "10",
+    "cause": "shot",
+    "by": [
+      "Himself"
+    ],
+    "summary": "Shot his own hand to stay awake after Mary sedated him.",
+    "where": "bond_story",
+    "location": "Mary, Episode 4",
+    "out_cold": false,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Mary story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Mary/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "11",
+    "cause": "drugged",
+    "by": [
+      "mary"
+    ],
+    "summary": "Sedated him so she could go alone.",
+    "where": "bond_story",
+    "location": "Mary, Episode 3",
+    "out_cold": false,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Mary story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Mary/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "12",
+    "cause": "drugged",
+    "by": [
+      "viper"
+    ],
+    "summary": "Drugged him on a date and left him in a secret club.",
+    "where": "bond_story",
+    "location": "Viper, Episode 3",
+    "out_cold": true,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Viper story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Viper/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "13",
+    "cause": "drugged",
+    "by": [
+      "emma"
+    ],
+    "summary": "Made him a health drink from expired milk and seafood. He collapsed.",
+    "where": "bond_story",
+    "location": "Emma, Episode 1",
+    "out_cold": true,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Emma story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Emma/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "14",
+    "cause": "drugged",
+    "by": [
+      "emma"
+    ],
+    "summary": "Came to visit smelling so strong that he passed out.",
+    "where": "bond_story",
+    "location": "Emma: Tactical Upgrade, Episode 1",
+    "out_cold": true,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Emma: Tactical Upgrade story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Emma:_Tactical_Upgrade/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "15",
+    "cause": "hurt",
+    "by": [
+      "guilty"
+    ],
+    "summary": "Grabbed his arms to see if he still trusted her. One of them fractured.",
+    "where": "bond_story",
+    "location": "Guilty, Episode 3",
+    "out_cold": true,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Guilty story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Guilty/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "16",
+    "cause": "hurt",
+    "by": [
+      "miranda"
+    ],
+    "summary": "Shielded him from a bomb that never went off, and dislocated his shoulders.",
+    "where": "bond_story",
+    "location": "Miranda, Episodes 4 and 5",
+    "out_cold": false,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Miranda story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Miranda/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "17",
+    "cause": "hurt",
+    "by": [
+      "volume"
+    ],
+    "summary": "Punched him on a live talk show. He woke up 24 hours later.",
+    "where": "bond_story",
+    "location": "Volume, Episode 3",
+    "out_cold": true,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Volume story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Volume/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "18",
+    "cause": "hurt",
+    "by": [
+      "yulha"
+    ],
+    "summary": "Bit him several times, drunk, so he could share her pain.",
+    "where": "bond_story",
+    "location": "Yulha, Episode 4",
+    "out_cold": false,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Yulha story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Yulha/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "19",
+    "cause": "hurt",
+    "by": [
+      "Unknown"
+    ],
+    "summary": "Rushed to the ER with critical wounds from a mission.",
+    "where": "main_story",
+    "location": "Chapter 13",
+    "out_cold": false,
+    "spoiler": true,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Pepper story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Pepper/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "20",
+    "cause": "own_fault",
+    "by": [
+      "Himself"
+    ],
+    "summary": "Ran headfirst into a fence while fleeing from ghosts.",
+    "where": "event_story",
+    "location": "Boom! The Ghost!",
+    "out_cold": true,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Boom! The Ghost!",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Boom!_The_Ghost!",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "21",
+    "cause": "own_fault",
+    "by": [
+      "Himself"
+    ],
+    "summary": "Rolled into a wall while searching a room for secrets.",
+    "where": "bond_story",
+    "location": "Maiden: Ice Rose, Episode 2",
+    "out_cold": true,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Maiden: Ice Rose story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Maiden:_Ice_Rose/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "22",
+    "cause": "own_fault",
+    "by": [
+      "Himself"
+    ],
+    "summary": "Tripped on his blanket while chasing after Velvet.",
+    "where": "bond_story",
+    "location": "Velvet, Episode 1",
+    "out_cold": true,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Velvet story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Velvet/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "23",
+    "cause": "own_fault",
+    "by": [
+      "Himself"
+    ],
+    "summary": "Drank with Velvet and passed out in the middle of a promise.",
+    "where": "bond_story",
+    "location": "Velvet, Episode 4",
+    "out_cold": true,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Velvet story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Velvet/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "24",
+    "cause": "own_fault",
+    "by": [
+      "Himself"
+    ],
+    "summary": "Ate raw fish with Neon. They both got food poisoning.",
+    "where": "event_story",
+    "location": "Blue Water Island",
+    "out_cold": false,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Blue Water Island",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Blue_Water_Island",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "25",
+    "cause": "own_fault",
+    "by": [
+      "Himself"
+    ],
+    "summary": "Stepped on a poisonous sea urchin and told nobody until the next day.",
+    "where": "bond_story",
+    "location": "Mary: Bay Goddess, Episode 2",
+    "out_cold": false,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Mary: Bay Goddess story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Mary:_Bay_Goddess/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "26",
+    "cause": "collapsed",
+    "by": [
+      "A polar bear"
+    ],
+    "summary": "Cornered by a polar bear while dressed as one. He passed out when Neve found him.",
+    "where": "bond_story",
+    "location": "Neve, Episode 4",
+    "out_cold": true,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Neve story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Neve/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "27",
+    "cause": "collapsed",
+    "by": [
+      "Unknown"
+    ],
+    "summary": "Found unconscious by Rapunzel, who was about to give him mouth-to-mouth.",
+    "where": "bond_story",
+    "location": "Rapunzel, Episode 1",
+    "out_cold": true,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Rapunzel story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rapunzel/Story",
+      "accessed": "2026-12-28"
+    }
+  },
+  {
+    "id": "28",
+    "cause": "collapsed",
+    "by": [
+      "Work"
+    ],
+    "summary": "Spent a week in the infirmary after pushing himself too hard in battle.",
+    "where": "bond_story",
+    "location": "Grave, Episode 1",
+    "out_cold": false,
+    "spoiler": false,
+    "verified": false,
+    "source": {
+      "kind": "wiki",
+      "ref": "NIKKE Wiki: Grave story",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Grave/Story",
+      "accessed": "2026-12-28"
+    }
+  }
+]
