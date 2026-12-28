@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Liberation, Episode 4",
+      "summary": "She pulls him close to test whether contact with him makes her stronger.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Nihilister story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Nihilister/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

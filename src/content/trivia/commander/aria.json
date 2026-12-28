@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "flirting",
+      "type": "implied",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She sings him a private encore about always being with him.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Aria story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Aria/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}
