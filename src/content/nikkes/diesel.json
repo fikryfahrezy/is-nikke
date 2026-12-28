@@ -2,5 +2,8 @@
   "name": "Diesel",
   "squad": "Infinity Rail",
   "manufacturer": "Elysion",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Commander"
+  ]
 }

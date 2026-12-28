@@ -2,5 +2,8 @@
   "name": "Viper",
   "squad": "Exotic",
   "tracked": true,
-  "manufacturer": "Tetra"
+  "manufacturer": "Tetra",
+  "calls": [
+    "Honey"
+  ]
 }

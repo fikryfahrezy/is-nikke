@@ -1,5 +1,8 @@
 {
   "name": "Cinderella",
   "squad": "Old Tales",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Prince"
+  ]
 }

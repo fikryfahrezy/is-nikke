@@ -2,5 +2,8 @@
   "name": "Arcana",
   "squad": "Best Seller",
   "manufacturer": "Elysion",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "[name]"
+  ]
 }

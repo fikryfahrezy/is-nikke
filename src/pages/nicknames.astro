@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import { getRoster } from '../lib/commander';
+
+const groups = new Map<string, { id: string; name: string }[]>();
+for (const { id, name, tracked, calls } of await getRoster()) {
+  if (!tracked) continue;
+  for (const call of calls ?? []) groups.set(call, [...(groups.get(call) ?? []), { id, name }]);
+}
+const label = (call: string) => call.replace(/^\[name\]-(.+)/, 'His name + "$1"').replace('[name]', 'His name');
+// The two plain answers go last.
+const plain = ['[name]', 'Commander'];
+const names = [...groups.keys()]
+  .sort((a, b) => plain.indexOf(a) - plain.indexOf(b) || label(a).localeCompare(label(b)));
+---
+<Base title="Nicknames" description="What each Nikke calls the Commander in NIKKE.">
+  <h1>What she calls the Commander</h1>
+  <ul class="names">
+    {names.map((call) => (
+      <li class:list={{ wide: plain.includes(call) }}>
+        <h2>{label(call)}</h2>
+        <p>{groups.get(call)!.map((n, i) => <>{i > 0 && ', '}<a href={`/commander/${n.id}/`}>{n.name}</a></>)}</p>
+      </li>
+    ))}
+  </ul>
+  <p class="muted">Source: <a href="https://nikke-goddess-of-victory-international.fandom.com/" rel="noopener noreferrer" target="_blank">NIKKE Wiki</a></p>
+</Base>

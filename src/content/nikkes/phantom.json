@@ -2,5 +2,8 @@
   "name": "Phantom",
   "squad": "Best Seller",
   "manufacturer": "Elysion",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Monsieur"
+  ]
 }

@@ -2,5 +2,8 @@
   "name": "Ade",
   "squad": "Maid For You",
   "manufacturer": "Tetra",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Master"
+  ]
 }

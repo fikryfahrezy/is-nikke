@@ -1,7 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import { getRoster } from '../lib/commander';
-const count = (await getRoster()).filter((n) => n.tier).length;
+const roster = (await getRoster()).filter((n) => n.tier);
+const named = roster.filter((n) => n.calls);
 ---
 <Base title="NIKKE trivia">
   <h1>NIKKE trivia</h1>
@@ -9,7 +10,12 @@ const count = (await getRoster()).filter((n) => n.tier).length;
     <a class="panel case" href="/commander/">
       <h2>Commander relations</h2>
       <p>What the Commander has done with each Nikke.</p>
-      <p class="muted">{count} characters</p>
+      <p class="muted">{roster.length} characters</p>
+    </a>
+    <a class="panel case" href="/nicknames/">
+      <h2>Nicknames</h2>
+      <p>What each Nikke calls the Commander.</p>
+      <p class="muted">{named.length} characters</p>
     </a>
   </div>
 </Base>

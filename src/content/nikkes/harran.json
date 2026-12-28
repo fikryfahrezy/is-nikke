@@ -2,5 +2,8 @@
   "name": "Harran",
   "squad": "Inherit",
   "manufacturer": "Pilgrim",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Follower"
+  ]
 }

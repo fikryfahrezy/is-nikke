@@ -2,5 +2,8 @@
   "name": "Rapi",
   "squad": "Counters",
   "manufacturer": "Elysion",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Commander"
+  ]
 }

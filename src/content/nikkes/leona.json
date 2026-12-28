@@ -2,5 +2,8 @@
   "name": "Leona",
   "squad": "Happy Zoo",
   "manufacturer": "Tetra",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Zoo Keeper"
+  ]
 }

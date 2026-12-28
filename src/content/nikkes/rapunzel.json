@@ -2,5 +2,8 @@
   "name": "Rapunzel",
   "squad": "Pioneer",
   "tracked": true,
-  "manufacturer": "Pilgrim"
+  "manufacturer": "Pilgrim",
+  "calls": [
+    "Believer"
+  ]
 }

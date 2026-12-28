@@ -2,5 +2,8 @@
   "name": "Centi",
   "squad": "Mighty Tools",
   "manufacturer": "Missilis",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Boss"
+  ]
 }

@@ -2,5 +2,8 @@
   "name": "Scarlet",
   "squad": "Pioneer",
   "manufacturer": "Pilgrim",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "My Lord"
+  ]
 }

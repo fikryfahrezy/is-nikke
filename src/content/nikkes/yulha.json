@@ -2,5 +2,8 @@
   "name": "Yulha",
   "squad": "Triangle",
   "manufacturer": "Tetra",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Newbie"
+  ]
 }

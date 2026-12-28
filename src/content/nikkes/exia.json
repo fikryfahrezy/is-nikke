@@ -2,5 +2,8 @@
   "name": "Exia",
   "squad": "Protocol",
   "manufacturer": "Tetra",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Noob"
+  ]
 }

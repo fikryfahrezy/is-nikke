@@ -2,5 +2,8 @@
   "name": "Trina",
   "squad": "Botanic Garden",
   "manufacturer": "Missilis",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Sun"
+  ]
 }

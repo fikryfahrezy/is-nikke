@@ -2,5 +2,8 @@
   "name": "Rumani",
   "squad": "Nepenthe",
   "manufacturer": "Tetra",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Gym Rat"
+  ]
 }

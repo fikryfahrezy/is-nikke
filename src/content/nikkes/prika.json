@@ -2,5 +2,8 @@
   "name": "Prika",
   "squad": "T.T. STAR",
   "manufacturer": "Tetra",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Muse"
+  ]
 }

@@ -13,6 +13,8 @@ const nikkes = defineCollection({
     squad: z.string().optional(),
     manufacturer: z.string().optional(),
     weapon: z.string().optional(),
+    // What she calls the Commander. "[name]" stands for the player's own name.
+    calls: z.array(z.string().min(1)).min(1).optional(),
     // Set to true by hand, only for characters who clearly look and act like adults.
     tracked: z.boolean().default(false),
     placeholder: z.boolean().default(false),

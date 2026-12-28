@@ -2,5 +2,8 @@
   "name": "Mihara",
   "squad": "Wardress",
   "tracked": true,
-  "manufacturer": "Missilis"
+  "manufacturer": "Missilis",
+  "calls": [
+    "Commander"
+  ]
 }

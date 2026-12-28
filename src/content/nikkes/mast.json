@@ -2,5 +2,9 @@
   "name": "Mast",
   "squad": "Aegis",
   "manufacturer": "Elysion",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Captain",
+    "Master Captain"
+  ]
 }

@@ -2,5 +2,8 @@
   "name": "Yan",
   "squad": "Talentum",
   "manufacturer": "Tetra",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Rookie"
+  ]
 }

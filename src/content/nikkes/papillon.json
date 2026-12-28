@@ -1,4 +1,7 @@
 {
   "name": "Papillon",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Honey"
+  ]
 }

@@ -2,5 +2,8 @@
   "name": "Red Hood",
   "squad": "Goddess",
   "manufacturer": "Pilgrim",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Handsome"
+  ]
 }

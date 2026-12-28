@@ -1,5 +1,8 @@
 {
   "name": "Dorothy",
   "manufacturer": "Pilgrim",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Your Grace"
+  ]
 }

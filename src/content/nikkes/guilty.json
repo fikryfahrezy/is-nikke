@@ -2,5 +2,8 @@
   "name": "Guilty",
   "squad": "Real Kindness",
   "manufacturer": "Missilis",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Counselor"
+  ]
 }

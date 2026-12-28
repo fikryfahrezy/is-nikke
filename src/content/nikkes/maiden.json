@@ -2,5 +2,8 @@
   "name": "Maiden",
   "squad": "Extrinsic",
   "manufacturer": "Elysion",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Commander"
+  ]
 }

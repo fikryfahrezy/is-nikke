@@ -2,5 +2,8 @@
   "name": "Maxwell",
   "squad": "Matis",
   "tracked": true,
-  "manufacturer": "Missilis"
+  "manufacturer": "Missilis",
+  "calls": [
+    "Cutey"
+  ]
 }

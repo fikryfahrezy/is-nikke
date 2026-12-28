@@ -2,5 +2,8 @@
   "name": "Elegg",
   "squad": "Electric Shock",
   "manufacturer": "Missilis",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Mr. Commander"
+  ]
 }

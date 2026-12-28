@@ -2,5 +2,8 @@
   "name": "Grave",
   "squad": "Old Tales",
   "manufacturer": "Pilgrim",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Superhuman"
+  ]
 }

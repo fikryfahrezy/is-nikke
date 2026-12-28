@@ -2,5 +2,8 @@
   "name": "Emma",
   "squad": "Absolute",
   "manufacturer": "Elysion",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Commander"
+  ]
 }

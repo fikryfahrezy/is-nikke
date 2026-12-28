@@ -2,5 +2,8 @@
   "name": "Blanc",
   "squad": "777",
   "tracked": true,
-  "manufacturer": "Tetra"
+  "manufacturer": "Tetra",
+  "calls": [
+    "Pit Boss"
+  ]
 }

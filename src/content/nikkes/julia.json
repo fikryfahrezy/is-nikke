@@ -2,5 +2,8 @@
   "name": "Julia",
   "squad": "Master Hand",
   "manufacturer": "Missilis",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Conductor"
+  ]
 }

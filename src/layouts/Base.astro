@@ -13,6 +13,7 @@ const url = new URL(path, Astro.site);
 const image = new URL('/og.png', Astro.site);
 const nav = [
   { href: '/commander/', label: 'Commander', on: path.startsWith('/commander') },
+  { href: '/nicknames/', label: 'Nicknames', on: path.startsWith('/nicknames') },
   { href: '/request/', label: 'Request', on: path.startsWith('/request') },
   { href: '/about/', label: 'About', on: path.startsWith('/about') },
 ];

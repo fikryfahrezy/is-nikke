@@ -2,5 +2,8 @@
   "name": "Trony",
   "squad": "Electric Shock",
   "manufacturer": "Missilis",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Commander"
+  ]
 }

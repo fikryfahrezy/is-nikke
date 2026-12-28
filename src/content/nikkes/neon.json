@@ -2,5 +2,8 @@
   "name": "Neon",
   "squad": "Counters",
   "manufacturer": "Elysion",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Master"
+  ]
 }

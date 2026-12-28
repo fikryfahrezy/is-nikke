@@ -2,5 +2,8 @@
   "name": "Rosanna",
   "squad": "Underworld Queen",
   "tracked": true,
-  "manufacturer": "Tetra"
+  "manufacturer": "Tetra",
+  "calls": [
+    "Mister"
+  ]
 }

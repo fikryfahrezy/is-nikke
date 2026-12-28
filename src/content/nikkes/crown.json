@@ -2,5 +2,8 @@
   "name": "Crown",
   "squad": "White Knight",
   "manufacturer": "Pilgrim",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Advisor"
+  ]
 }

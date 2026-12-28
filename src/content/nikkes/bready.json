@@ -2,5 +2,8 @@
   "name": "Bready",
   "squad": "Cooking Oil",
   "manufacturer": "Tetra",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Bonne Bouche"
+  ]
 }

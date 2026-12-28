@@ -2,5 +2,8 @@
   "name": "Milk",
   "squad": "Cafe Sweety",
   "manufacturer": "Tetra",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Pal"
+  ]
 }

@@ -2,5 +2,8 @@
   "name": "Aria",
   "squad": "Prima Donna",
   "manufacturer": "Tetra",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Maestro"
+  ]
 }

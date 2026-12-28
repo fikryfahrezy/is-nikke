@@ -2,5 +2,8 @@
   "name": "Mary",
   "squad": "Seraphim",
   "tracked": true,
-  "manufacturer": "Tetra"
+  "manufacturer": "Tetra",
+  "calls": [
+    "Commander"
+  ]
 }

@@ -1,5 +1,8 @@
 {
   "name": "Marian",
   "tracked": true,
-  "manufacturer": "Elysion"
+  "manufacturer": "Elysion",
+  "calls": [
+    "Commander"
+  ]
 }

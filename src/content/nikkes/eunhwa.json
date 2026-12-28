@@ -2,5 +2,9 @@
   "name": "Eunhwa",
   "squad": "Absolute",
   "manufacturer": "Elysion",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Weakling",
+    "Junior Blockhead"
+  ]
 }

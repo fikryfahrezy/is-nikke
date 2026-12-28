@@ -2,5 +2,8 @@
   "name": "A2",
   "squad": "YoRHa",
   "manufacturer": "Abnormal",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Commander"
+  ]
 }

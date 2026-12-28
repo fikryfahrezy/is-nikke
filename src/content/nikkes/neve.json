@@ -2,5 +2,8 @@
   "name": "Neve",
   "squad": "Unlimited",
   "manufacturer": "Tetra",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Burly Bear"
+  ]
 }

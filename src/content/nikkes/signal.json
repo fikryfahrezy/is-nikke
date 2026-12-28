@@ -2,5 +2,8 @@
   "name": "Signal",
   "squad": "The Scouts",
   "manufacturer": "Elysion",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Commander"
+  ]
 }

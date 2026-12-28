@@ -2,5 +2,8 @@
   "name": "Marciana",
   "squad": "Academia",
   "manufacturer": "Elysion",
-  "tracked": true
+  "tracked": true,
+  "calls": [
+    "Commander"
+  ]
 }
