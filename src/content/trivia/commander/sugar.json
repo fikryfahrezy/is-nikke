@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "After turning her down several times, he finally kisses her.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Sugar story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Sugar/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "slept_together",
+      "type": "implied",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "They are found asleep together in the arboretum without clothes.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Trina story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Trina/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

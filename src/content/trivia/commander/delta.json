@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "flirting",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Delta: Ninja Thief, Episode 5",
+      "summary": "He finds her waiting in his bed and moves to the sofa.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Delta: Ninja Thief story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Delta:_Ninja_Thief/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

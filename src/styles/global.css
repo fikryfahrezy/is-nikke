@@ -80,7 +80,7 @@ dialog form { float: right; }
 .moment-title { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
 .badge { font-size: .78rem; font-weight: 600; padding: .1rem .5rem; background: #d6ebfd; }
 .badge[data-type='shown'] { background: var(--ink); color: #fff; }
-.badge[data-type='fan_theory'], .badge[data-type='unverified'] { background: #fff; outline: 1px dashed var(--muted); outline-offset: -1px; }
+.badge[data-type='fan_theory'] { background: #fff; outline: 1px dashed var(--muted); outline-offset: -1px; }
 .spoiler summary { cursor: pointer; background: var(--ink); color: #fff; padding: .5rem .75rem; }
 .spoiler[open] summary { background: #3a444e; }
 .sources { font-size: .85rem; }
@@ -94,7 +94,6 @@ dialog form { float: right; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
-.card-name small { display: block; color: var(--highlight); font: 400 .75rem 'Inter', sans-serif; }
 .request { display: grid; gap: 1rem; max-width: 640px; }
 .request label { display: grid; gap: .25rem; font-weight: 600; }
 .request p { margin: 0; }

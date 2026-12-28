@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "main_story",
+      "location": "Chapter 19",
+      "summary": "She gives him a big hug when he reaches Eden safely.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Papillon story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Papillon/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

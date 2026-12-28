@@ -1,6 +1,23 @@
 {
   "moments": [
     {
+      "act": "slept_together",
+      "type": "implied",
+      "where": "bond_story",
+      "location": "Soda: Twinkling Bunny, Episode 5",
+      "summary": "They undress in the bathroom to \"do laundry\" together.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Soda: Twinkling Bunny story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Soda:_Twinkling_Bunny/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
       "act": "kiss",
       "type": "shown",
       "where": "bond_story",

@@ -13,7 +13,7 @@ Unofficial NIKKE trivia site built with Astro.
 
 The tier is calculated from the highest `verified` moment, ignoring any `fan_theory`. The build fails if a moment has no source, or if an untracked character has a trivia file. Keep summaries short and non-explicit.
 
-Characters with only unverified moments get a provisional tier marked "Unverified". Check the scene in the game, correct the entry, then set `verified` to `true`.
+Characters with only unverified moments get a provisional tier. Check the scene in the game, correct the entry, then set `verified` to `true`.
 
 If the site address changes, update `astro.config.mjs` and `public/robots.txt`.
 

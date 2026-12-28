@@ -43,7 +43,7 @@ const evidence = Object.entries(EVIDENCE).filter(([k]) => k !== 'fan_theory');
               data-moments={JSON.stringify(inTier(n).map((m) => [m.type, m.where]))}
             >
               <a class="card" href={`/commander/${n.id}/`} data-open={`file-${n.id}`}>
-                <Portrait name={n.name} /><span class="card-name">{n.name}{n.unverified && <small>Unverified</small>}</span>
+                <Portrait name={n.name} /><span class="card-name">{n.name}</span>
               </a>
             </li>
           ))}

@@ -27,7 +27,6 @@ const facts = [nikke.squad, nikke.manufacturer, nikke.weapon].filter(Boolean).jo
         <p class="moment-title">
           <strong>{ACTS[m.act].label}</strong>
           <span class="badge" data-type={m.type}>{EVIDENCE[m.type]}</span>
-          {!m.verified && <span class="badge" data-type="unverified">Unverified</span>}
         </p>
         <p class="muted">{PLACES[m.where]}, {m.location}</p>
         {m.spoiler ? (

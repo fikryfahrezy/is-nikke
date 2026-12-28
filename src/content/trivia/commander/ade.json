@@ -1,6 +1,40 @@
 {
   "moments": [
     {
+      "act": "slept_together",
+      "type": "implied",
+      "where": "bond_story",
+      "location": "Ade: Agent Bunny, Episode 5",
+      "summary": "She asks to spend the night together, and he nods.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Ade: Agent Bunny story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Ade:_Agent_Bunny/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Ade: Agent Bunny, Episode 5",
+      "summary": "They kiss after she admits her feelings.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Ade: Agent Bunny story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Ade:_Agent_Bunny/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
       "act": "close_contact",
       "type": "shown",
       "where": "bond_story",

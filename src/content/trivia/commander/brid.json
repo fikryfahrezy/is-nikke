@@ -1,6 +1,23 @@
 {
   "moments": [
     {
+      "act": "slept_together",
+      "type": "implied",
+      "where": "bond_story",
+      "location": "Brid: Silent Track, Episode 5",
+      "summary": "Already a couple, they collapse onto the sofa at dawn on their day off.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Brid: Silent Track story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Brid:_Silent_Track/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
       "act": "kiss",
       "type": "shown",
       "where": "bond_story",

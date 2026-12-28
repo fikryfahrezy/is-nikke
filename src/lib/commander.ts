@@ -37,8 +37,6 @@ export async function getRoster() {
         id,
         ...data,
         moments: file?.moments ?? [],
-        // The tier rests on leads nobody has checked in the game yet
-        unverified: !!file && deciding(file.moments).some((m) => !m.verified),
         // null = untracked or not reviewed yet
         tier: file ? tierOf(file.moments) : null,
       };

@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She leans on his back and says she enjoys his company.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: K story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/K/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

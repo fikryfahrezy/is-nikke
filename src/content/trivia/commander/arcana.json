@@ -1,6 +1,40 @@
 {
   "moments": [
     {
+      "act": "slept_together",
+      "type": "stated",
+      "where": "bond_story",
+      "location": "Arcana: Fortune Mate, Episode 5",
+      "summary": "They wake up after spending the night together.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Arcana: Fortune Mate story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Arcana:_Fortune_Mate/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Arcana: Fortune Mate, Episode 5",
+      "summary": "They kiss after she promises to keep his records safe.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Arcana: Fortune Mate story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Arcana:_Fortune_Mate/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
       "act": "close_contact",
       "type": "shown",
       "where": "bond_story",

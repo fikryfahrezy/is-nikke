@@ -1,6 +1,23 @@
 {
   "moments": [
     {
+      "act": "romance",
+      "type": "stated",
+      "where": "bond_story",
+      "location": "Privaty: Unkind Maid, Episode 5",
+      "summary": "He tells her he has feelings for her, then asks her out.",
+      "spoiler": true,
+      "verified": false,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Privaty: Unkind Maid story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Privaty:_Unkind_Maid/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
       "act": "close_contact",
       "type": "shown",
       "where": "favorite_item",
