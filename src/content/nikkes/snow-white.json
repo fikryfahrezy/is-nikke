@@ -1,0 +1,8 @@
+{
+  "name": "Snow White",
+  "squad": "Pioneer",
+  "manufacturer": "Pilgrim",
+  "calls": [
+    "[name]"
+  ]
+}

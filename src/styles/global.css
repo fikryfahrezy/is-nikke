@@ -56,6 +56,7 @@ button:hover { background: #e3f1fd; }
 [data-tier='C'] { --t: #7cc1f8; --ti: #17191c; }
 [data-tier='D'] { --t: #b9ddfa; --ti: #17191c; }
 [data-tier='E'] { --t: #d3dae1; --ti: #17191c; }
+[data-tier='?'] { --t: #56606b; --ti: #fff; }
 .cards { list-style: none; margin: 0; padding: .75rem; display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
 .empty { color: var(--muted); font-size: .9rem; }
 .card { display: block; width: 112px; background: var(--ink); color: #fff; text-decoration: none; transition: transform .15s; }

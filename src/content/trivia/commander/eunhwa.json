@@ -1,3 +1,20 @@
 {
-  "moments": []
+  "moments": [
+    {
+      "act": "flirting",
+      "type": "implied",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She blushes when her squad teases her about liking him.",
+      "spoiler": true,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Eunhwa story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Eunhwa/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
 }

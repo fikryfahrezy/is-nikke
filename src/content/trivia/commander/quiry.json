@@ -1,0 +1,20 @@
+{
+  "moments": [
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 3",
+      "summary": "They hold hands while he shows her around the Outpost.",
+      "spoiler": true,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Quiry story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Quiry/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

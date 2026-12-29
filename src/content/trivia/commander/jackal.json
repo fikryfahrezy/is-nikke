@@ -1,0 +1,20 @@
+{
+  "moments": [
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 4",
+      "summary": "She holds his hand all the way home from dinner because she wants to.",
+      "spoiler": true,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Jackal story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Jackal/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

@@ -1,3 +1,20 @@
 {
-  "moments": []
+  "moments": [
+    {
+      "act": "flirting",
+      "type": "implied",
+      "where": "bond_story",
+      "location": "Episode 3",
+      "summary": "He bites into the pepper she just tasted, and the indirect kiss flusters her.",
+      "spoiler": true,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Prika story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Prika/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
 }

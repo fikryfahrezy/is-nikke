@@ -1,0 +1,36 @@
+{
+  "moments": [
+    {
+      "act": "romance",
+      "type": "stated",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She realizes she has fallen in love with him.",
+      "spoiler": true,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Vesti story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Vesti/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 4",
+      "summary": "He holds her close when a horror movie scares her.",
+      "spoiler": true,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Vesti story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Vesti/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

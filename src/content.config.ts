@@ -31,6 +31,8 @@ const source = z
 const commander = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/content/trivia/commander' }),
   schema: z.strictObject({
+    // True once her stories were checked. With no moments, that means "Strictly business".
+    checked: z.boolean().default(false),
     moments: z.array(
       z.strictObject({
         act: z.enum(keys(ACTS)),

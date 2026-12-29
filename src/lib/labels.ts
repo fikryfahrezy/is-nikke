@@ -5,6 +5,8 @@ export const TIERS = [
   { id: 'C', name: 'Close contact' },
   { id: 'D', name: 'Just flirting' },
   { id: 'E', name: 'Strictly business' },
+  // No moments recorded and not marked as checked, so she isn't ranked.
+  { id: '?', name: 'Unlisted' },
 ] as const;
 
 export type TierId = (typeof TIERS)[number]['id'];

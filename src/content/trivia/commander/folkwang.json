@@ -1,0 +1,20 @@
+{
+  "moments": [
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "He keeps his promise and hugs her after she wins back her title.",
+      "spoiler": true,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Folkwang story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Folkwang/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

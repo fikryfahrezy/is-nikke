@@ -22,7 +22,7 @@ const facts = [nikke.squad, nikke.manufacturer, nikke.weapon].filter(Boolean).jo
     {nikke.placeholder && <p class="sample">Placeholder data, not a real character</p>}
   </div>
 </div>
-{nikke.moments.length === 0 && <p>Nothing romantic happened.</p>}
+{nikke.moments.length === 0 && <p>{tier.id === '?' ? 'Not ranked.' : 'Nothing romantic found.'}</p>}
 {nikke.moments.length > 0 && (
   <ol class="moments">
     {nikke.moments.map((m) => (

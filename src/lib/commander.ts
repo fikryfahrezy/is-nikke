@@ -10,7 +10,8 @@ export function deciding(moments: Moment[]): Moment[] {
 
 const rank = (id: TierId) => TIERS.findIndex((t) => t.id === id);
 
-export function tierOf(moments: Moment[]): TierId {
+export function tierOf(moments: Moment[], checked = false): TierId {
+  if (moments.length === 0 && !checked) return '?';
   return deciding(moments)
     .map((m): TierId => ACTS[m.act].tier)
     .reduce<TierId>((best, t) => (rank(t) < rank(best) ? t : best), 'E');
@@ -28,8 +29,8 @@ export async function getRoster() {
 
   return nikkes
     .map(({ id, data }) => {
-      const moments = files.get(id)?.moments ?? [];
-      return { id, ...data, moments, tier: tierOf(moments) };
+      const { moments = [], checked = false } = files.get(id) ?? {};
+      return { id, ...data, moments, tier: tierOf(moments, checked) };
     })
     .sort((a, b) => a.name.localeCompare(b.name));
 }

@@ -1,0 +1,20 @@
+{
+  "moments": [
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She hugs him with trembling hands after deciding to stay close to him.",
+      "spoiler": true,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Admi story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Admi/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

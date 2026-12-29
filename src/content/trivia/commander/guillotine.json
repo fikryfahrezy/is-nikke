@@ -1,0 +1,20 @@
+{
+  "moments": [
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "He kisses the back of her hand at an initiation ceremony, and she gets flustered.",
+      "spoiler": true,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Guillotine story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Guillotine/Story",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

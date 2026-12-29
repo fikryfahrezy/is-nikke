@@ -1,0 +1,20 @@
+{
+  "moments": [
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "event_story",
+      "location": "Clay, More!, True Victory",
+      "summary": "She squeezes him in a tight hug after Milk wins the match.",
+      "spoiler": true,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Clay, More!",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Clay,_More!",
+          "accessed": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}
