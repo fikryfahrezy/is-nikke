@@ -1,0 +1,20 @@
+{
+  "moments": [
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 4",
+      "summary": "She gives him a big hug, as she does with everyone she likes.",
+      "spoiler": true,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Tia story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Tia/Story",
+          "accessed": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}
