@@ -1,0 +1,10 @@
+---
+import { getChapters } from '../lib/chapters';
+
+/** Links "Chapter 23" of the main story to its summary, if there is one. */
+interface Props { where: string; location: string }
+const { where, location } = Astro.props;
+const n = where === 'main_story' ? location.match(/^Chapter (\d+)/)?.[1] : undefined;
+const chapter = (await getChapters()).find((c) => c.id === n);
+---
+{chapter && <>{' '}(<a href={`/story/${chapter.id}/`}>summary</a>)</>}

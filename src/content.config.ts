@@ -64,4 +64,16 @@ const injuries = defineCollection({
   }),
 });
 
-export const collections = { nikkes, commander, injuries };
+const chapters = defineCollection({
+  loader: file('./src/content/trivia/chapters.json'),
+  schema: z.strictObject({
+    id: z.string().regex(/^\d+$/),
+    title: z.string().min(1),
+    summary: z.string().min(1).max(700),
+    // Character ids, or plain text for anyone without a page.
+    characters: z.array(z.string().min(1)).min(1),
+    source: z.url({ protocol: /^https$/ }),
+  }),
+});
+
+export const collections = { nikkes, commander, injuries, chapters };

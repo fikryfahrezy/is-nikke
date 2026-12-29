@@ -1,0 +1,40 @@
+---
+import Base from '../../layouts/Base.astro';
+import Culprits from '../../components/Culprits.astro';
+import { getChapters } from '../../lib/chapters';
+import { getInjuries } from '../../lib/injuries';
+
+export async function getStaticPaths() {
+  const all = await getChapters();
+  return all.map((chapter, i) => ({
+    params: { chapter: chapter.id },
+    props: { chapter, prev: all[i - 1], next: all[i + 1] },
+  }));
+}
+const { chapter, prev, next } = Astro.props;
+const injuries = (await getInjuries()).filter((i) => i.where === 'main_story' && i.location === `Chapter ${chapter.id}`);
+---
+<Base title={`Chapter ${chapter.id}: ${chapter.title}`} description={`What happens in chapter ${chapter.id} of the NIKKE main story, "${chapter.title}".`}>
+  <p><a href="/story/">All chapters</a></p>
+  <article class="panel file">
+    <p class="muted">Chapter {chapter.id}</p>
+    <h1>{chapter.title}</h1>
+    <details class="spoiler story">
+      <summary>Show spoiler</summary>
+      <p>{chapter.summary}</p>
+      <h2>Characters</h2>
+      <p><Culprits by={chapter.characters} /></p>
+      {injuries.length > 0 && (
+        <>
+          <h2>Injuries</h2>
+          <ul>{injuries.map((i) => <li><Culprits by={i.by} />: {i.summary}</li>)}</ul>
+        </>
+      )}
+    </details>
+    <p class="sources">Source: <a href={chapter.source} rel="noopener noreferrer" target="_blank">NIKKE Wiki</a></p>
+  </article>
+  <nav class="pager" aria-label="Chapters">
+    {prev && <a href={`/story/${prev.id}/`} rel="prev">Chapter {prev.id}: {prev.title}</a>}
+    {next && <a href={`/story/${next.id}/`} rel="next">Chapter {next.id}: {next.title}</a>}
+  </nav>
+</Base>

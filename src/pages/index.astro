@@ -4,6 +4,7 @@ import { getCollection } from 'astro:content';
 import { getRoster } from '../lib/commander';
 const roster = await getRoster();
 const injuries = await getCollection('injuries');
+const chapters = await getCollection('chapters');
 const named = roster.filter((n) => n.calls);
 ---
 <Base title="NIKKE trivia">
@@ -13,6 +14,16 @@ const named = roster.filter((n) => n.calls);
       <h2>Commander relations</h2>
       <p>What the Commander has done with each Nikke.</p>
       <p class="muted">{roster.length} characters</p>
+    </a>
+    <a class="panel case" href="/quiz/">
+      <h2>Who calls you this?</h2>
+      <p>Guess the Nikke from the nickname.</p>
+      <p class="muted">10 questions</p>
+    </a>
+    <a class="panel case" href="/quiz/injuries/">
+      <h2>Who did this to him?</h2>
+      <p>Guess the Nikke from the injury.</p>
+      <p class="muted">10 questions</p>
     </a>
     <a class="panel case" href="/nicknames/">
       <h2>Nicknames</h2>
@@ -24,15 +35,10 @@ const named = roster.filter((n) => n.calls);
       <p>What the Commander has survived, and who did it.</p>
       <p class="muted">{injuries.length} incidents</p>
     </a>
-    <a class="panel case" href="/quiz/">
-      <h2>Who calls you this?</h2>
-      <p>Guess the Nikke from the nickname.</p>
-      <p class="muted">10 questions</p>
-    </a>
-    <a class="panel case" href="/quiz/injuries/">
-      <h2>Who did this to him?</h2>
-      <p>Guess the Nikke from the injury.</p>
-      <p class="muted">10 questions</p>
+    <a class="panel case" href="/story/">
+      <h2>Main story</h2>
+      <p>What happens in each chapter.</p>
+      <p class="muted">{chapters.length} chapters</p>
     </a>
   </div>
 </Base>

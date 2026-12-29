@@ -13,9 +13,10 @@ const url = new URL(path, Astro.site);
 const image = new URL('/og.png', Astro.site);
 const nav = [
   { href: '/commander/', label: 'Commander', on: path.startsWith('/commander') },
+  { href: '/quiz/', label: 'Quiz', on: path.startsWith('/quiz') },
   { href: '/nicknames/', label: 'Nicknames', on: path.startsWith('/nicknames') },
   { href: '/injuries/', label: 'Injuries', on: path.startsWith('/injuries') },
-  { href: '/quiz/', label: 'Quiz', on: path.startsWith('/quiz') },
+  { href: '/story/', label: 'Story', on: path.startsWith('/story') },
   { href: '/request/', label: 'Request', on: path.startsWith('/request') },
 ];
 ---

@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import ChapterLink from '../components/ChapterLink.astro';
 import Culprits from '../components/Culprits.astro';
 import { getInjuries } from '../lib/injuries';
 import { CAUSES, PLACES } from '../lib/labels';
@@ -25,7 +26,7 @@ const causes = Object.entries(CAUSES).map(([id, label]) => ({ label, list: all.f
             {i.spoiler ? (
               <details class="spoiler"><summary>Show spoiler</summary><p><strong><Culprits by={i.by} /></strong></p><p>{i.summary}</p></details>
             ) : <p>{i.summary}</p>}
-            <p class="muted">{PLACES[i.where]}: <a href={i.source.url} rel="noopener noreferrer" target="_blank">{i.location}</a></p>
+            <p class="muted">{PLACES[i.where]}: <a href={i.source.url} rel="noopener noreferrer" target="_blank">{i.location}</a><ChapterLink where={i.where} location={i.location} /></p>
           </li>
         ))}
       </ul>
