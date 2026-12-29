@@ -1,6 +1,22 @@
 {
   "moments": [
     {
+      "act": "slept_together",
+      "type": "implied",
+      "where": "bond_story",
+      "location": "Milk: Blooming Bunny, Episode 5",
+      "summary": "Alone in his room, she says she is ready for what he has in mind, and the scene ends there.",
+      "spoiler": true,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Milk: Blooming Bunny story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Milk:_Blooming_Bunny/Story",
+          "accessed": "2026-12-29"
+        }
+      ]
+    },
+    {
       "act": "kiss",
       "type": "shown",
       "where": "bond_story",

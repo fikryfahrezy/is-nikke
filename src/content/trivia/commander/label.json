@@ -1,0 +1,20 @@
+{
+  "moments": [
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She gives him a very light first kiss, then faints.",
+      "spoiler": true,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Label story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Label/Story",
+          "accessed": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}

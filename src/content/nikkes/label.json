@@ -1,0 +1,8 @@
+{
+  "name": "Label",
+  "squad": "Best Seller",
+  "manufacturer": "Elysion",
+  "calls": [
+    "[name]"
+  ]
+}

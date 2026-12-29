@@ -1,0 +1,8 @@
+{
+  "name": "Ark Ranger Black",
+  "squad": "Ark Rangers",
+  "manufacturer": "Tetra",
+  "calls": [
+    "[name]"
+  ]
+}

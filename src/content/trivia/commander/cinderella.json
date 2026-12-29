@@ -1,4 +1,20 @@
 {
-  "checked": true,
-  "moments": []
+  "moments": [
+    {
+      "act": "kiss",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Cinderella: Crystal Wave, Episode 5",
+      "summary": "She kisses him, then asks him to take the lead for a second kiss.",
+      "spoiler": true,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Cinderella: Crystal Wave story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Cinderella:_Crystal_Wave/Story",
+          "accessed": "2026-12-29"
+        }
+      ]
+    }
+  ]
 }

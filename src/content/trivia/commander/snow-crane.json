@@ -1,0 +1,36 @@
+{
+  "moments": [
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "She puts him to bed after he falls asleep and kisses his forehead.",
+      "spoiler": true,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Snow Crane story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Snow_Crane/Story",
+          "accessed": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "act": "close_contact",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 2",
+      "summary": "She holds his hand so he won't get lost.",
+      "spoiler": true,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Snow Crane story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Snow_Crane/Story",
+          "accessed": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}

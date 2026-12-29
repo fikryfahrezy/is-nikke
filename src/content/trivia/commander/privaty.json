@@ -1,6 +1,23 @@
 {
   "moments": [
     {
+      "act": "kiss",
+      "type": "shown",
+      "where": "event_story",
+      "location": "2x2 Love, SxP-2: 02-01",
+      "summary": "She gives him a small kiss while asking him to be patient.",
+      "condition": "Only on Privaty's route",
+      "spoiler": true,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: 2x2 Love",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/2x2_Love",
+          "accessed": "2026-12-28"
+        }
+      ]
+    },
+    {
       "act": "romance",
       "type": "stated",
       "where": "bond_story",

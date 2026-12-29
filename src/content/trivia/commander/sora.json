@@ -1,0 +1,20 @@
+{
+  "moments": [
+    {
+      "act": "flirting",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 3",
+      "summary": "She flirts with him and insists on feeding him while his hands are full.",
+      "spoiler": true,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Sora story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Sora/Story",
+          "accessed": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Anchor",
+  "squad": "Aegis",
+  "manufacturer": "Elysion",
+  "calls": [
+    "Captain",
+    "Master"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "moments": [
+    {
+      "act": "flirting",
+      "type": "shown",
+      "where": "bond_story",
+      "location": "Episode 5",
+      "summary": "While they rehearse as a couple, she teases that she won't let him rest tonight.",
+      "spoiler": true,
+      "sources": [
+        {
+          "kind": "wiki",
+          "ref": "NIKKE Wiki: Mint story",
+          "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Mint/Story",
+          "accessed": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}
